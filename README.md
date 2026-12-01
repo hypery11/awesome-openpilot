@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-108-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--11--30-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-114-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--01-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -28,21 +28,24 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-11-24 and 2026-11-30 (derived from git history).
+Added between 2026-11-25 and 2026-12-01 (derived from git history).
 
 - **[leaf-gw](https://github.com/siigna/leaf-gw)** — Research decision core for an inline Chassis CAN gateway (an Ocelot-based interceptor with a fail-open relay) that adds openpilot longitudinal (gas/brake) control to a 2018–2023 Nissan Leaf (ZE1) while keeping the car's stock emergency braking, with the matching openpilot car-controller code; bench and dedicated test car only. _(Hardware & ports)_
 - **[zhpilot](https://github.com/proyy/zhpilot)** — Community sunnypilot-based port for the Great Wall (GWM) Tank 500 (2022–26) and Haval Raptor (2023–24), published as a single-commit snapshot of sunnypilot's `release-tizi-staging` with its own params and data directories so it doesn't affect other installs; bench testing and learning only, not for road use; README in Chinese. _(Hardware & ports)_
 - **[vpphb](https://github.com/siigna/vpphb)** — KiCad pass-through harness box for Volvo / Polestar CMA cars (XC40, C40, Polestar 2) that sits inline on the VCU1 connector so a comma device can intercept Mid 1 CAN, with a fail-safe relay bypass when the ignition is off and transient / ESD protection; the `board-as-code` branch keeps the schematic as code with mutation-tested checks. _(Hardware & ports)_
-- **[opdash](https://github.com/Felixowns/opdash-repo)** — Local dashboard that pulls openpilot drives from the device over SSH, stitches each route's segments into one video per camera, and shows a PlotJuggler-style plotter of every log field synced to the video, map and a timeline of engagements, disengagements, alerts and lane changes; drive list with engaged % and GPS traces, optional auto-sync. _(CAN, DBC & data tools)_
-- **[carrotdev (Turnlight matrix)](https://github.com/joongyu01/carrotdev)** — Per-car table of which CAN paths do and don't work for CarrotPilot's turn-signal (Turnlight) feature on Hyundai, Kia and Genesis models, with the evidence and step-by-step test methods behind each cell; published as a web page, README in Korean. _(CAN, DBC & data tools)_
-- **[Comma Clips](https://github.com/Jahnkeanater/Comma-Clips)** — Locally hosted web UI, like a local comma connect, that reads drives straight off a comma device over SSH and exports full-resolution MP4 clips from the road, wide or driver camera, with an optional telemetry overlay (speed, engagement, turn signals, lead car, steering); runs on a Linux desktop and works from a phone, plus a standalone Android app. Read-only on the device; tested on a comma 4 with sunnypilot. _(Dashcam, UI & companions)_
-- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot. _(Self-hosted backends & installers)_
+- **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — All-client-side web app (GitHub Pages) that scans a public openpilot route for invalid `liveCalibration` messages: it fetches the route's qlogs (falling back to rlogs), decompresses and decodes them in the browser, and reports the last valid calibration before an invalid one, or the earliest valid calibration as an all-clear. _(CAN, DBC & data tools)_
+- **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant custom integration, set up with your comma JWT, that tracks a comma device's GPS location on the map, adds sensor entities for device stats and usage, and shows the live road and driver cameras, the same stream as comma connect's camera button. _(Dashcam, UI & companions)_
+- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot. Unavailable (404, checked 2026-12-01). _(Self-hosted backends & installers)_
+- **[homeconnect](https://github.com/bamonroe/homeconnect)** — Home-first, self-hosted comma connect server in Rust (one binary, SQLite and files on disk) that implements comma's device contract so a device only needs repointing, pulls drives over a restricted SSH key, and adds in-browser driver / full-res camera playback and log retention. _(Self-hosted backends & installers)_
 - **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — Car-agnostic camera road perception service that runs openpilot's MIT driving models (v0.11.1 `driving_vision` + `driving_policy`, or supercombo v0.9.7) on a phone, with a Poco F1 on postmarketOS (ncnn / Vulkan) as the reference deployment, and serves path, lane lines, road edges and lead vehicles over an HTTP / WebSocket API; it informs the driver and never controls the car. _(Models, training & research)_
 
 <details>
-<summary>1 more added this week</summary>
+<summary>4 more added this week</summary>
 
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Research notes, data summaries, figures and patches for openpilot on the Toyota RAV4 (TSS 2 / 2.5): what limits LTA (angle) lateral control, LTA vs LKA torque control, and how openpilot can drive the dash LTA icon and lane-line display; the patches change panda safety code and are for supervised testing only. Companion to the author's ars510-radar. _(Models, training & research)_
+- **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — Benchmarks of openpilot's driving model (`driving_supercombo.onnx`) on an Apple Silicon Mac (tinygrad Metal, onnxruntime CoreML and CPU), plus a standalone closed-loop bridge that lets the model steer and set speed in the MetaDrive simulator, covering lane keeping, traffic, emergency braking and lane changes, without building full openpilot; README mostly in Chinese. _(Models, training & research)_
+- **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — Reproducible distribution-shift study of openpilot v0.9.7's production `supercombo` model: in CARLA-rendered scenes its uncertainty heads stay below their real-data p95, so it doesn't signal when it is blind, while real night and glare don't collapse it. _(Models, training & research)_
+- **[Sunnylink Wiki](https://github.com/vinnie291/sunnylink-wiki)** — Community-driven wiki at sunnylink.wiki for sunnypilot: an encyclopedia of its settings, toggles, supported cars and driving models, plus an interactive 3D driving simulator, a telemetry replay analyzer and a configuration consultant. _(Docs & learning)_
 
 </details>
 
@@ -94,7 +97,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[FrogPilot](https://github.com/FrogAi/FrogPilot)** — Customizable community fork.
 - **[FrogPilot-Resources](https://github.com/FrogAi/FrogPilot-Resources)** — Models, themes and assets FrogPilot downloads.
 - **[dragonpilot](https://github.com/dragonpilot/dragonpilot)** — openpilot-based driver assistance fork.
-- **[StarPilot](https://github.com/StarPilotHQ/StarPilot)** — Monthly-updated open-source fork.
+- **[StarPilot](https://github.com/StarPilotHQ/StarPilot)** — Monthly-updated open-source fork. Unavailable (404, checked 2026-12-01).
 - **[openpilot](https://github.com/j-vanetten/openpilot)** — jvePilot: FCA/Stellantis hybrid openpilot + ACC.
 - **[openpilot](https://github.com/BogGyver/openpilot)** — Fork for pre-AP / AP1 / AP2 Tesla cars.
 - **[zoompilot](https://github.com/zoompilot/zoompilot)** — Driver assistance fork focused on Mazda.
@@ -146,6 +149,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[comma-four-spherical](https://github.com/hewers/comma-four-spherical)** — Calibrates the three comma four cameras as one rig and stitches recorded openpilot drives into equirectangular (360°) videos from the rlogs and camera files; the cabin camera only contributes scenery seen through the door windows, so occupants are never drawn, and incomplete segments are skipped rather than filled with made-up frames.
 - **[opdash](https://github.com/Felixowns/opdash-repo)** — Local dashboard that pulls openpilot drives from the device over SSH, stitches each route's segments into one video per camera, and shows a PlotJuggler-style plotter of every log field synced to the video, map and a timeline of engagements, disengagements, alerts and lane changes; drive list with engaged % and GPS traces, optional auto-sync.
 - **[carrotdev (Turnlight matrix)](https://github.com/joongyu01/carrotdev)** — Per-car table of which CAN paths do and don't work for CarrotPilot's turn-signal (Turnlight) feature on Hyundai, Kia and Genesis models, with the evidence and step-by-step test methods behind each cell; published as a web page, README in Korean.
+- **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — All-client-side web app (GitHub Pages) that scans a public openpilot route for invalid `liveCalibration` messages: it fetches the route's qlogs (falling back to rlogs), decompresses and decodes them in the browser, and reports the last valid calibration before an invalid one, or the earliest valid calibration as an all-clear.
 
 ## Dashcam, UI & companions
 
@@ -170,6 +174,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[Comma 4 Drive Visualizer](https://github.com/spanconstant5/comma4-visualizer)** — Windows desktop app (built into a single EXE with one script) that replays openpilot routes downloaded from a comma 4 in a ui-alt / replay-clipper style view: road camera video, telemetry from the logs, a radar top-down and alert banners, with video export.
 - **[T-UI](https://github.com/mlocoteta/t-ui)** — Android app (5+) that shows what openpilot/StarPilot sees (lane lines, path, lead and other cars, engagement, set speed, speed limit, alerts) on a head unit, tablet or phone, reading a read-only HUD API over the comma's Wi-Fi hotspot; the comma side is the separate [t-ui-comma-patch](https://github.com/mlocoteta/t-ui-comma-patch) for StarPilot. In development and not yet tested on a device.
 - **[Comma Clips](https://github.com/Jahnkeanater/Comma-Clips)** — Locally hosted web UI, like a local comma connect, that reads drives straight off a comma device over SSH and exports full-resolution MP4 clips from the road, wide or driver camera, with an optional telemetry overlay (speed, engagement, turn signals, lead car, steering); runs on a Linux desktop and works from a phone, plus a standalone Android app. Read-only on the device; tested on a comma 4 with sunnypilot.
+- **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant custom integration, set up with your comma JWT, that tracks a comma device's GPS location on the map, adds sensor entities for device stats and usage, and shows the live road and driver cameras, the same stream as comma connect's camera button.
 
 ## Self-hosted backends & installers
 
@@ -178,7 +183,8 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[openpilot-installer-generator](https://github.com/sshane/openpilot-installer-generator)** — Generates custom fork installer binaries.
 - **[comma-analytics](https://github.com/clickityclickclickclick/comma-analytics)** — Self-hosted Grafana dashboard for comma / openpilot drives.
 - **[openpilot-tailscale](https://github.com/TurboCE/openpilot-tailscale)** — Install script that puts official Tailscale ARM64 binaries on AGNOS devices running openpilot, CarrotPilot or FrogPilot, keeps them and the login state in /data, and starts them 90 seconds after boot from a systemd timer; README in Korean.
-- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot.
+- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot. Unavailable (404, checked 2026-12-01).
+- **[homeconnect](https://github.com/bamonroe/homeconnect)** — Home-first, self-hosted comma connect server in Rust (one binary, SQLite and files on disk) that implements comma's device contract so a device only needs repointing, pulls drives over a restricted SSH key, and adds in-browser driver / full-res camera playback and log retention.
 
 ## Models, training & research
 
@@ -202,6 +208,8 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[openpilot-attention](https://github.com/luzijun360/openpilot-attention)** — macOS and Windows desktop app that runs openpilot's own driver-monitoring model (`dmonitoring_model.onnx`) offline on an ordinary webcam to estimate head pose and eye closure, giving tiered distraction alerts with openpilot's alert sounds; README in Simplified Chinese, with an English version.
 - **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — Car-agnostic camera road perception service that runs openpilot's MIT driving models (v0.11.1 `driving_vision` + `driving_policy`, or supercombo v0.9.7) on a phone, with a Poco F1 on postmarketOS (ncnn / Vulkan) as the reference deployment, and serves path, lane lines, road edges and lead vehicles over an HTTP / WebSocket API; it informs the driver and never controls the car.
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Research notes, data summaries, figures and patches for openpilot on the Toyota RAV4 (TSS 2 / 2.5): what limits LTA (angle) lateral control, LTA vs LKA torque control, and how openpilot can drive the dash LTA icon and lane-line display; the patches change panda safety code and are for supervised testing only. Companion to the author's ars510-radar.
+- **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — Benchmarks of openpilot's driving model (`driving_supercombo.onnx`) on an Apple Silicon Mac (tinygrad Metal, onnxruntime CoreML and CPU), plus a standalone closed-loop bridge that lets the model steer and set speed in the MetaDrive simulator, covering lane keeping, traffic, emergency braking and lane changes, without building full openpilot; README mostly in Chinese.
+- **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — Reproducible distribution-shift study of openpilot v0.9.7's production `supercombo` model: in CARLA-rendered scenes its uncertainty heads stay below their real-data p95, so it doesn't signal when it is blind, while real night and glare don't collapse it.
 
 ## Docs & learning
 
@@ -209,6 +217,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[docs](https://github.com/ophwug/docs)** — Unofficial docs of fixes and tweaks for comma devices.
 - **[comma-wiki-cn](https://github.com/12kv/comma-wiki-cn)** — Chinese-language comma / openpilot wiki.
 - **[dragonpilot_wiki](https://github.com/dragonpilot/dragonpilot_wiki)** — dragonpilot wiki.
+- **[Sunnylink Wiki](https://github.com/vinnie291/sunnylink-wiki)** — Community-driven wiki at sunnylink.wiki for sunnypilot: an encyclopedia of its settings, toggles, supported cars and driving models, plus an interactive 3D driving simulator, a telemetry replay analyzer and a configuration consultant.
 
 ## Closed-source / commercial (for reference)
 

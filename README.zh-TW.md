@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-108-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--11--30-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-114-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--01-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,21 +28,24 @@
 
 ## 本週新增
 
-2026-11-24 至 2026-11-30 新增的條目（依 git 紀錄整理）。
+2026-11-25 至 2026-12-01 新增的條目（依 git 紀錄整理）。
 
 - **[leaf-gw](https://github.com/siigna/leaf-gw)** — 研究性質的串接式 Chassis CAN 閘道決策核心（以 Ocelot 為基礎的攔截器，附故障時直通的繼電器），為 2018–2023 年 Nissan Leaf（ZE1）加上 openpilot 縱向（油門／煞車）控制，同時保留原廠緊急煞車，並附對應的 openpilot 車輛控制器程式；僅限實驗台與專用測試車。 _(硬體與移植)_
 - **[zhpilot](https://github.com/proyy/zhpilot)** — 以 sunnypilot 為基礎的社群移植，支援長城（GWM）坦克 500（2022–26）與哈弗猛龍（2023–24），以 sunnypilot `release-tizi-staging` 的單一提交快照發布，使用獨立的參數與資料目錄，不影響裝置上其他安裝；僅供台架測試與學習，請勿上路；README 為中文。 _(硬體與移植)_
 - **[vpphb](https://github.com/siigna/vpphb)** — 以 KiCad 設計的串接線束盒，給 Volvo／Polestar CMA 平台車款（XC40、C40、Polestar 2），裝在 VCU1 接頭上讓 comma 裝置攔截 Mid 1 CAN，熄火時由繼電器以銅線直通作為故障保護，並有突波／ESD 防護；`board-as-code` 分支把電路圖寫成程式碼，檢查經過變異測試。 _(硬體與移植)_
-- **[opdash](https://github.com/Felixowns/opdash-repo)** — 本機儀表板，透過 SSH 從裝置拉下 openpilot 行程，把每條路線的片段拼成每顆鏡頭一支影片，並提供 PlotJuggler 風格的繪圖器，可畫出每個日誌欄位，與影片、地圖以及介入、脫離、警示與變換車道的時間軸同步；行程清單顯示介入比例與 GPS 軌跡，可選擇自動同步。 _(CAN、DBC 與資料工具)_
-- **[carrotdev (Turnlight matrix)](https://github.com/joongyu01/carrotdev)** — 整理 CarrotPilot 方向燈（Turnlight）功能在現代、起亞與 Genesis 各車型上哪些 CAN 路徑可用、哪些不可用的對照表，每一格都附依據與逐步測試方法；以網頁發布，README 為韓文。 _(CAN、DBC 與資料工具)_
-- **[Comma Clips](https://github.com/Jahnkeanater/Comma-Clips)** — 在本機架設的網頁介面，像本機版的 comma connect，透過 SSH 直接讀取 comma 裝置上的行程，從前路、廣角或駕駛鏡頭匯出全解析度 MP4 片段，可選擇疊加遙測資訊（車速、介入狀態、方向燈、前車、轉向）；在 Linux 桌機上執行，可用手機操作，另有不需電腦的 Android App。對裝置只讀不寫；在執行 sunnypilot 的 comma 4 上測試。 _(行車紀錄、UI 與周邊)_
-- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — 瀏覽器 USB 救援頁面（桌面版 Chrome，也架在 flash.firestar.link），以 comma 的 USB 燒錄工具為基礎，適用 comma 3、3X 與目前的 AGNOS 裝置：依選定的 StarPilot 分支或任何公開 GitHub openpilot 分支所指定的 AGNOS 版本燒錄，可清除 cache 與 userdata 成乾淨檔案系統，並可預先寫入 SSH 公鑰與 Wi-Fi 設定供首次開機使用。 _(自架後端與安裝工具)_
+- **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — 完全在用戶端執行的網頁工具（GitHub Pages），掃描公開 openpilot 路線中無效的 `liveCalibration` 訊息：抓取路線的 qlog（沒有就改用 rlog），在瀏覽器內解壓與解碼，回報無效校正前最後一筆有效校正，若都正常則以最早的有效校正作為確認。 _(CAN、DBC 與資料工具)_
+- **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant 自訂整合，用你的 comma JWT 設定：在地圖上追蹤 comma 裝置的 GPS 位置、以感測器實體顯示裝置統計與使用資料，並可看即時的道路與駕駛鏡頭，與 comma connect 相機按鈕是同一串流。 _(行車紀錄、UI 與周邊)_
+- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — 瀏覽器 USB 救援頁面（桌面版 Chrome，也架在 flash.firestar.link），以 comma 的 USB 燒錄工具為基礎，適用 comma 3、3X 與目前的 AGNOS 裝置：依選定的 StarPilot 分支或任何公開 GitHub openpilot 分支所指定的 AGNOS 版本燒錄，可清除 cache 與 userdata 成乾淨檔案系統，並可預先寫入 SSH 公鑰與 Wi-Fi 設定供首次開機使用。已失效（404，檢查日期 2026-12-01）。 _(自架後端與安裝工具)_
+- **[homeconnect](https://github.com/bamonroe/homeconnect)** — 以家用為優先、用 Rust 寫的自架 comma connect 伺服器（單一執行檔、SQLite 與磁碟檔案），實作 comma 的裝置協定，裝置只要改指向即可；透過受限的 SSH 金鑰拉取行車資料，並加上瀏覽器內的駕駛鏡頭／全解析度影像播放與日誌保留。 _(自架後端與安裝工具)_
 - **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — 不限車種的鏡頭道路感知服務，在手機上執行 openpilot 的 MIT 授權駕駛模型（v0.11.1 `driving_vision` + `driving_policy`，或 supercombo v0.9.7），參考部署為執行 postmarketOS 的 Poco F1（ncnn／Vulkan），並透過 HTTP／WebSocket API 提供路徑、車道線、路緣與前車資訊；只提供資訊給駕駛，從不控制車輛。 _(模型、訓練與研究)_
 
 <details>
-<summary>本週另外新增 1 條</summary>
+<summary>本週另外新增 4 條</summary>
 
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Toyota RAV4（TSS 2／2.5）上 openpilot 的研究筆記、資料摘要、圖表與修補：LTA（角度）橫向控制受什麼限制、LTA 與 LKA 扭力控制的比較，以及 openpilot 如何驅動儀表上的 LTA 圖示與車道線顯示；修補會改動 panda 安全程式碼，僅供有人監督的測試。與作者的 ars510-radar 互為搭配。 _(模型、訓練與研究)_
+- **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — 在 Apple Silicon Mac 上測試 openpilot 駕駛模型（`driving_supercombo.onnx`）的效能（tinygrad Metal、onnxruntime CoreML 與 CPU），並附獨立的閉環橋接程式，讓模型在 MetaDrive 模擬器中自己轉向與控速，涵蓋車道維持、車流、緊急煞車與變換車道，不需編譯完整 openpilot；README 以中文為主。 _(模型、訓練與研究)_
+- **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — 可重現的分布偏移研究，對象是 openpilot v0.9.7 量產用的 `supercombo` 模型：在 CARLA 算繪的場景中，其不確定性輸出仍低於真實資料的 p95，等於「看不見」時不會發出訊號；而真實的夜間與眩光並不會讓它失準。 _(模型、訓練與研究)_
+- **[Sunnylink Wiki](https://github.com/vinnie291/sunnylink-wiki)** — sunnylink.wiki 上由社群維護的 sunnypilot 百科：整理設定、開關、支援車款與駕駛模型，另有互動式 3D 駕駛模擬器、遙測重播分析器與設定顧問。 _(文件與學習)_
 
 </details>
 
@@ -94,7 +97,7 @@
 - **[FrogPilot](https://github.com/FrogAi/FrogPilot)** — 可自訂的社群分支。
 - **[FrogPilot-Resources](https://github.com/FrogAi/FrogPilot-Resources)** — FrogPilot 下載的模型、主題等資源。
 - **[dragonpilot](https://github.com/dragonpilot/dragonpilot)** — openpilot 衍生分支。
-- **[StarPilot](https://github.com/StarPilotHQ/StarPilot)** — 每月更新的開源分支。
+- **[StarPilot](https://github.com/StarPilotHQ/StarPilot)** — 每月更新的開源分支。已失效（404，檢查日期 2026-12-01）。
 - **[openpilot](https://github.com/j-vanetten/openpilot)** — jvePilot：FCA 車款混合 ACC。
 - **[openpilot](https://github.com/BogGyver/openpilot)** — 給 pre-AP／AP1／AP2 Tesla 的分支。
 - **[zoompilot](https://github.com/zoompilot/zoompilot)** — 以 Mazda 為主的分支。
@@ -146,6 +149,7 @@
 - **[comma-four-spherical](https://github.com/hewers/comma-four-spherical)** — 把 comma four 的三顆鏡頭當成一組來校正，再從 rlog 與鏡頭檔把錄下的 openpilot 行程拼接成等距長方投影（360°）影片；車內鏡頭只取車門窗外的景物，不會畫出車內乘客，不完整的片段會直接略過，不會補造畫面。
 - **[opdash](https://github.com/Felixowns/opdash-repo)** — 本機儀表板，透過 SSH 從裝置拉下 openpilot 行程，把每條路線的片段拼成每顆鏡頭一支影片，並提供 PlotJuggler 風格的繪圖器，可畫出每個日誌欄位，與影片、地圖以及介入、脫離、警示與變換車道的時間軸同步；行程清單顯示介入比例與 GPS 軌跡，可選擇自動同步。
 - **[carrotdev (Turnlight matrix)](https://github.com/joongyu01/carrotdev)** — 整理 CarrotPilot 方向燈（Turnlight）功能在現代、起亞與 Genesis 各車型上哪些 CAN 路徑可用、哪些不可用的對照表，每一格都附依據與逐步測試方法；以網頁發布，README 為韓文。
+- **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — 完全在用戶端執行的網頁工具（GitHub Pages），掃描公開 openpilot 路線中無效的 `liveCalibration` 訊息：抓取路線的 qlog（沒有就改用 rlog），在瀏覽器內解壓與解碼，回報無效校正前最後一筆有效校正，若都正常則以最早的有效校正作為確認。
 
 ## 行車紀錄、UI 與周邊
 
@@ -170,6 +174,7 @@
 - **[Comma 4 Drive Visualizer](https://github.com/spanconstant5/comma4-visualizer)** — Windows 桌面程式（用一個腳本打包成單一 EXE），以類似 ui-alt／replay-clipper 的畫面重播從 comma 4 下載的 openpilot 路線：道路鏡頭影片、取自紀錄檔的遙測、雷達俯視圖與警示橫幅，並可匯出影片。
 - **[T-UI](https://github.com/mlocoteta/t-ui)** — Android App（5 以上），在車機、平板或手機上顯示 openpilot／StarPilot 看到的內容（車道線、路徑、前車與其他車輛、啟用狀態、設定速度、速限、警示），透過 comma 的 Wi-Fi 熱點讀取唯讀的 HUD API；comma 端是另一個給 StarPilot 用的 [t-ui-comma-patch](https://github.com/mlocoteta/t-ui-comma-patch)。仍在開發中，尚未在實機上測試。
 - **[Comma Clips](https://github.com/Jahnkeanater/Comma-Clips)** — 在本機架設的網頁介面，像本機版的 comma connect，透過 SSH 直接讀取 comma 裝置上的行程，從前路、廣角或駕駛鏡頭匯出全解析度 MP4 片段，可選擇疊加遙測資訊（車速、介入狀態、方向燈、前車、轉向）；在 Linux 桌機上執行，可用手機操作，另有不需電腦的 Android App。對裝置只讀不寫；在執行 sunnypilot 的 comma 4 上測試。
+- **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant 自訂整合，用你的 comma JWT 設定：在地圖上追蹤 comma 裝置的 GPS 位置、以感測器實體顯示裝置統計與使用資料，並可看即時的道路與駕駛鏡頭，與 comma connect 相機按鈕是同一串流。
 
 ## 自架後端與安裝工具
 
@@ -178,7 +183,8 @@
 - **[openpilot-installer-generator](https://github.com/sshane/openpilot-installer-generator)** — 產生自訂分支安裝程式。
 - **[comma-analytics](https://github.com/clickityclickclickclick/comma-analytics)** — 自架 Grafana 儀表板，分析 comma／openpilot 行程。
 - **[openpilot-tailscale](https://github.com/TurboCE/openpilot-tailscale)** — 安裝腳本，把官方 Tailscale ARM64 執行檔裝到跑 openpilot、CarrotPilot 或 FrogPilot 的 AGNOS 裝置上，執行檔與登入狀態保存在 /data，開機 90 秒後由 systemd timer 啟動；README 為韓文。
-- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — 瀏覽器 USB 救援頁面（桌面版 Chrome，也架在 flash.firestar.link），以 comma 的 USB 燒錄工具為基礎，適用 comma 3、3X 與目前的 AGNOS 裝置：依選定的 StarPilot 分支或任何公開 GitHub openpilot 分支所指定的 AGNOS 版本燒錄，可清除 cache 與 userdata 成乾淨檔案系統，並可預先寫入 SSH 公鑰與 Wi-Fi 設定供首次開機使用。
+- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — 瀏覽器 USB 救援頁面（桌面版 Chrome，也架在 flash.firestar.link），以 comma 的 USB 燒錄工具為基礎，適用 comma 3、3X 與目前的 AGNOS 裝置：依選定的 StarPilot 分支或任何公開 GitHub openpilot 分支所指定的 AGNOS 版本燒錄，可清除 cache 與 userdata 成乾淨檔案系統，並可預先寫入 SSH 公鑰與 Wi-Fi 設定供首次開機使用。已失效（404，檢查日期 2026-12-01）。
+- **[homeconnect](https://github.com/bamonroe/homeconnect)** — 以家用為優先、用 Rust 寫的自架 comma connect 伺服器（單一執行檔、SQLite 與磁碟檔案），實作 comma 的裝置協定，裝置只要改指向即可；透過受限的 SSH 金鑰拉取行車資料，並加上瀏覽器內的駕駛鏡頭／全解析度影像播放與日誌保留。
 
 ## 模型、訓練與研究
 
@@ -202,6 +208,8 @@
 - **[openpilot-attention](https://github.com/luzijun360/openpilot-attention)** — macOS 與 Windows 桌面 App，用一般網路攝影機離線執行 openpilot 原版駕駛監測模型（`dmonitoring_model.onnx`），估計頭部朝向與閉眼跡象，並以 openpilot 原版提示音給出分級分心提醒；README 為簡體中文，另附英文版。
 - **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — 不限車種的鏡頭道路感知服務，在手機上執行 openpilot 的 MIT 授權駕駛模型（v0.11.1 `driving_vision` + `driving_policy`，或 supercombo v0.9.7），參考部署為執行 postmarketOS 的 Poco F1（ncnn／Vulkan），並透過 HTTP／WebSocket API 提供路徑、車道線、路緣與前車資訊；只提供資訊給駕駛，從不控制車輛。
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Toyota RAV4（TSS 2／2.5）上 openpilot 的研究筆記、資料摘要、圖表與修補：LTA（角度）橫向控制受什麼限制、LTA 與 LKA 扭力控制的比較，以及 openpilot 如何驅動儀表上的 LTA 圖示與車道線顯示；修補會改動 panda 安全程式碼，僅供有人監督的測試。與作者的 ars510-radar 互為搭配。
+- **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — 在 Apple Silicon Mac 上測試 openpilot 駕駛模型（`driving_supercombo.onnx`）的效能（tinygrad Metal、onnxruntime CoreML 與 CPU），並附獨立的閉環橋接程式，讓模型在 MetaDrive 模擬器中自己轉向與控速，涵蓋車道維持、車流、緊急煞車與變換車道，不需編譯完整 openpilot；README 以中文為主。
+- **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — 可重現的分布偏移研究，對象是 openpilot v0.9.7 量產用的 `supercombo` 模型：在 CARLA 算繪的場景中，其不確定性輸出仍低於真實資料的 p95，等於「看不見」時不會發出訊號；而真實的夜間與眩光並不會讓它失準。
 
 ## 文件與學習
 
@@ -209,6 +217,7 @@
 - **[docs](https://github.com/ophwug/docs)** — comma 裝置非官方修正與調整文件。
 - **[comma-wiki-cn](https://github.com/12kv/comma-wiki-cn)** — 中文 comma／openpilot wiki。
 - **[dragonpilot_wiki](https://github.com/dragonpilot/dragonpilot_wiki)** — dragonpilot wiki。
+- **[Sunnylink Wiki](https://github.com/vinnie291/sunnylink-wiki)** — sunnylink.wiki 上由社群維護的 sunnypilot 百科：整理設定、開關、支援車款與駕駛模型，另有互動式 3D 駕駛模擬器、遙測重播分析器與設定顧問。
 
 ## 閉源／商業（對照用）
 
