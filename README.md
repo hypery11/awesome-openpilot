@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-114-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--01-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-117-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--02-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -28,20 +28,22 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-11-25 and 2026-12-01 (derived from git history).
+Added between 2026-11-26 and 2026-12-02 (derived from git history).
 
-- **[leaf-gw](https://github.com/siigna/leaf-gw)** — Research decision core for an inline Chassis CAN gateway (an Ocelot-based interceptor with a fail-open relay) that adds openpilot longitudinal (gas/brake) control to a 2018–2023 Nissan Leaf (ZE1) while keeping the car's stock emergency braking, with the matching openpilot car-controller code; bench and dedicated test car only. _(Hardware & ports)_
+- **[vamOS](https://github.com/commaai/vamOS)** — comma.ai's new operating system for the comma 3X and comma four, with scripts to build and flash the kernel and system images. _(Core (comma.ai))_
 - **[zhpilot](https://github.com/proyy/zhpilot)** — Community sunnypilot-based port for the Great Wall (GWM) Tank 500 (2022–26) and Haval Raptor (2023–24), published as a single-commit snapshot of sunnypilot's `release-tizi-staging` with its own params and data directories so it doesn't affect other installs; bench testing and learning only, not for road use; README in Chinese. _(Hardware & ports)_
 - **[vpphb](https://github.com/siigna/vpphb)** — KiCad pass-through harness box for Volvo / Polestar CMA cars (XC40, C40, Polestar 2) that sits inline on the VCU1 connector so a comma device can intercept Mid 1 CAN, with a fail-safe relay bypass when the ignition is off and transient / ESD protection; the `board-as-code` branch keeps the schematic as code with mutation-tested checks. _(Hardware & ports)_
+- **[VamOS (Asius)](https://github.com/asiusai/vamos)** — Fork of comma.ai's vamOS that serves as the device OS for the Asius v0, built around the Radxa Dragon Q6A to give openpilot an AGNOS-compatible environment without a screen or Android userspace. _(Hardware & ports)_
 - **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — All-client-side web app (GitHub Pages) that scans a public openpilot route for invalid `liveCalibration` messages: it fetches the route's qlogs (falling back to rlogs), decompresses and decodes them in the browser, and reports the last valid calibration before an invalid one, or the earliest valid calibration as an all-clear. _(CAN, DBC & data tools)_
 - **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant custom integration, set up with your comma JWT, that tracks a comma device's GPS location on the map, adds sensor entities for device stats and usage, and shows the live road and driver cameras, the same stream as comma connect's camera button. _(Dashcam, UI & companions)_
+- **[Asius app](https://github.com/asiusai/app)** — Web, Android and iOS companion for Asius and compatible openpilot devices: Bluetooth pairing and settings, a terminal, sending navigation routes, live cameras over WebRTC, recorded-route playback with Cabana, Android Auto and CarPlay, with end-to-end encrypted relay and configurable self-hosted servers. _(Dashcam, UI & companions)_
 - **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot. Unavailable (404, checked 2026-12-01). _(Self-hosted backends & installers)_
 - **[homeconnect](https://github.com/bamonroe/homeconnect)** — Home-first, self-hosted comma connect server in Rust (one binary, SQLite and files on disk) that implements comma's device contract so a device only needs repointing, pulls drives over a restricted SSH key, and adds in-browser driver / full-res camera playback and log retention. _(Self-hosted backends & installers)_
-- **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — Car-agnostic camera road perception service that runs openpilot's MIT driving models (v0.11.1 `driving_vision` + `driving_policy`, or supercombo v0.9.7) on a phone, with a Poco F1 on postmarketOS (ncnn / Vulkan) as the reference deployment, and serves path, lane lines, road edges and lead vehicles over an HTTP / WebSocket API; it informs the driver and never controls the car. _(Models, training & research)_
 
 <details>
-<summary>4 more added this week</summary>
+<summary>5 more added this week</summary>
 
+- **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — Car-agnostic camera road perception service that runs openpilot's MIT driving models (v0.11.1 `driving_vision` + `driving_policy`, or supercombo v0.9.7) on a phone, with a Poco F1 on postmarketOS (ncnn / Vulkan) as the reference deployment, and serves path, lane lines, road edges and lead vehicles over an HTTP / WebSocket API; it informs the driver and never controls the car. _(Models, training & research)_
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Research notes, data summaries, figures and patches for openpilot on the Toyota RAV4 (TSS 2 / 2.5): what limits LTA (angle) lateral control, LTA vs LKA torque control, and how openpilot can drive the dash LTA icon and lane-line display; the patches change panda safety code and are for supervised testing only. Companion to the author's ars510-radar. _(Models, training & research)_
 - **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — Benchmarks of openpilot's driving model (`driving_supercombo.onnx`) on an Apple Silicon Mac (tinygrad Metal, onnxruntime CoreML and CPU), plus a standalone closed-loop bridge that lets the model steer and set speed in the MetaDrive simulator, covering lane keeping, traffic, emergency braking and lane changes, without building full openpilot; README mostly in Chinese. _(Models, training & research)_
 - **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — Reproducible distribution-shift study of openpilot v0.9.7's production `supercombo` model: in CARLA-rendered scenes its uncertainty heads stay below their real-data p95, so it doesn't signal when it is blind, while real night and glare don't collapse it. _(Models, training & research)_
@@ -90,6 +92,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[panda](https://github.com/commaai/panda)** — Firmware for the panda CAN interface.
 - **[connect](https://github.com/commaai/connect)** — Web app to manage devices and routes.
 - **[comma-steering-control](https://github.com/commaai/comma-steering-control)** — Steering measurement dataset (~12,500 h).
+- **[vamOS](https://github.com/commaai/vamOS)** — comma.ai's new operating system for the comma 3X and comma four, with scripts to build and flash the kernel and system images.
 
 ## Forks & distributions
 
@@ -131,6 +134,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[leaf-gw](https://github.com/siigna/leaf-gw)** — Research decision core for an inline Chassis CAN gateway (an Ocelot-based interceptor with a fail-open relay) that adds openpilot longitudinal (gas/brake) control to a 2018–2023 Nissan Leaf (ZE1) while keeping the car's stock emergency braking, with the matching openpilot car-controller code; bench and dedicated test car only.
 - **[zhpilot](https://github.com/proyy/zhpilot)** — Community sunnypilot-based port for the Great Wall (GWM) Tank 500 (2022–26) and Haval Raptor (2023–24), published as a single-commit snapshot of sunnypilot's `release-tizi-staging` with its own params and data directories so it doesn't affect other installs; bench testing and learning only, not for road use; README in Chinese.
 - **[vpphb](https://github.com/siigna/vpphb)** — KiCad pass-through harness box for Volvo / Polestar CMA cars (XC40, C40, Polestar 2) that sits inline on the VCU1 connector so a comma device can intercept Mid 1 CAN, with a fail-safe relay bypass when the ignition is off and transient / ESD protection; the `board-as-code` branch keeps the schematic as code with mutation-tested checks.
+- **[VamOS (Asius)](https://github.com/asiusai/vamos)** — Fork of comma.ai's vamOS that serves as the device OS for the Asius v0, built around the Radxa Dragon Q6A to give openpilot an AGNOS-compatible environment without a screen or Android userspace.
 
 ## CAN, DBC & data tools
 
@@ -175,6 +179,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[T-UI](https://github.com/mlocoteta/t-ui)** — Android app (5+) that shows what openpilot/StarPilot sees (lane lines, path, lead and other cars, engagement, set speed, speed limit, alerts) on a head unit, tablet or phone, reading a read-only HUD API over the comma's Wi-Fi hotspot; the comma side is the separate [t-ui-comma-patch](https://github.com/mlocoteta/t-ui-comma-patch) for StarPilot. In development and not yet tested on a device.
 - **[Comma Clips](https://github.com/Jahnkeanater/Comma-Clips)** — Locally hosted web UI, like a local comma connect, that reads drives straight off a comma device over SSH and exports full-resolution MP4 clips from the road, wide or driver camera, with an optional telemetry overlay (speed, engagement, turn signals, lead car, steering); runs on a Linux desktop and works from a phone, plus a standalone Android app. Read-only on the device; tested on a comma 4 with sunnypilot.
 - **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant custom integration, set up with your comma JWT, that tracks a comma device's GPS location on the map, adds sensor entities for device stats and usage, and shows the live road and driver cameras, the same stream as comma connect's camera button.
+- **[Asius app](https://github.com/asiusai/app)** — Web, Android and iOS companion for Asius and compatible openpilot devices: Bluetooth pairing and settings, a terminal, sending navigation routes, live cameras over WebRTC, recorded-route playback with Cabana, Android Auto and CarPlay, with end-to-end encrypted relay and configurable self-hosted servers.
 
 ## Self-hosted backends & installers
 
