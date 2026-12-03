@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-117-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--02-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-119-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--03-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,25 +28,26 @@
 
 ## 本週新增
 
-2026-11-26 至 2026-12-02 新增的條目（依 git 紀錄整理）。
+2026-11-27 至 2026-12-03 新增的條目（依 git 紀錄整理）。
 
 - **[vamOS](https://github.com/commaai/vamOS)** — comma.ai 為 comma 3X 與 comma four 打造的新作業系統，附建置與燒錄核心、系統映像的腳本。 _(官方核心（comma.ai）)_
 - **[zhpilot](https://github.com/proyy/zhpilot)** — 以 sunnypilot 為基礎的社群移植，支援長城（GWM）坦克 500（2022–26）與哈弗猛龍（2023–24），以 sunnypilot `release-tizi-staging` 的單一提交快照發布，使用獨立的參數與資料目錄，不影響裝置上其他安裝；僅供台架測試與學習，請勿上路；README 為中文。 _(硬體與移植)_
 - **[vpphb](https://github.com/siigna/vpphb)** — 以 KiCad 設計的串接線束盒，給 Volvo／Polestar CMA 平台車款（XC40、C40、Polestar 2），裝在 VCU1 接頭上讓 comma 裝置攔截 Mid 1 CAN，熄火時由繼電器以銅線直通作為故障保護，並有突波／ESD 防護；`board-as-code` 分支把電路圖寫成程式碼，檢查經過變異測試。 _(硬體與移植)_
 - **[VamOS (Asius)](https://github.com/asiusai/vamos)** — comma.ai vamOS 的分支，作為 Asius v0 的裝置作業系統：以 Radxa Dragon Q6A 為基礎，在沒有螢幕與 Android 使用者空間的情況下，為 openpilot 提供與 AGNOS 相容的執行環境。 _(硬體與移植)_
 - **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — 完全在用戶端執行的網頁工具（GitHub Pages），掃描公開 openpilot 路線中無效的 `liveCalibration` 訊息：抓取路線的 qlog（沒有就改用 rlog），在瀏覽器內解壓與解碼，回報無效校正前最後一筆有效校正，若都正常則以最早的有效校正作為確認。 _(CAN、DBC 與資料工具)_
+- **[Panda white J2534](https://github.com/Meich3000/Panda-white-J2534-ODIS-DiagRA-more)** — Windows 上的 J2534（04.04）pass-thru 驅動程式，把 comma.ai white panda 變成 `PANDA_white` 診斷介面，供已授權的 ODIS、DiagRA-D、VC-Tool 與其他 J2534 軟體使用，可選擇 CAN 匯流排並讀取電瓶電壓；需要 debug 版的 panda 韌體。 _(CAN、DBC 與資料工具)_
 - **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant 自訂整合，用你的 comma JWT 設定：在地圖上追蹤 comma 裝置的 GPS 位置、以感測器實體顯示裝置統計與使用資料，並可看即時的道路與駕駛鏡頭，與 comma connect 相機按鈕是同一串流。 _(行車紀錄、UI 與周邊)_
 - **[Asius app](https://github.com/asiusai/app)** — 給 Asius 與相容 openpilot 裝置的網頁、Android 與 iOS 周邊 App：藍牙配對與設定、終端機、傳送導航路線、透過 WebRTC 觀看即時鏡頭、以 Cabana 播放已錄路線、Android Auto 與 CarPlay，並以端對端加密中繼，可改用自架伺服器。 _(行車紀錄、UI 與周邊)_
 - **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — 瀏覽器 USB 救援頁面（桌面版 Chrome，也架在 flash.firestar.link），以 comma 的 USB 燒錄工具為基礎，適用 comma 3、3X 與目前的 AGNOS 裝置：依選定的 StarPilot 分支或任何公開 GitHub openpilot 分支所指定的 AGNOS 版本燒錄，可清除 cache 與 userdata 成乾淨檔案系統，並可預先寫入 SSH 公鑰與 Wi-Fi 設定供首次開機使用。已失效（404，檢查日期 2026-12-01）。 _(自架後端與安裝工具)_
-- **[homeconnect](https://github.com/bamonroe/homeconnect)** — 以家用為優先、用 Rust 寫的自架 comma connect 伺服器（單一執行檔、SQLite 與磁碟檔案），實作 comma 的裝置協定，裝置只要改指向即可；透過受限的 SSH 金鑰拉取行車資料，並加上瀏覽器內的駕駛鏡頭／全解析度影像播放與日誌保留。 _(自架後端與安裝工具)_
 
 <details>
-<summary>本週另外新增 5 條</summary>
+<summary>本週另外新增 6 條</summary>
 
-- **[roadsense](https://github.com/PiotrTopa/chris-roadsense)** — 不限車種的鏡頭道路感知服務，在手機上執行 openpilot 的 MIT 授權駕駛模型（v0.11.1 `driving_vision` + `driving_policy`，或 supercombo v0.9.7），參考部署為執行 postmarketOS 的 Poco F1（ncnn／Vulkan），並透過 HTTP／WebSocket API 提供路徑、車道線、路緣與前車資訊；只提供資訊給駕駛，從不控制車輛。 _(模型、訓練與研究)_
+- **[homeconnect](https://github.com/bamonroe/homeconnect)** — 以家用為優先、用 Rust 寫的自架 comma connect 伺服器（單一執行檔、SQLite 與磁碟檔案），實作 comma 的裝置協定，裝置只要改指向即可；透過受限的 SSH 金鑰拉取行車資料，並加上瀏覽器內的駕駛鏡頭／全解析度影像播放與日誌保留。 _(自架後端與安裝工具)_
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Toyota RAV4（TSS 2／2.5）上 openpilot 的研究筆記、資料摘要、圖表與修補：LTA（角度）橫向控制受什麼限制、LTA 與 LKA 扭力控制的比較，以及 openpilot 如何驅動儀表上的 LTA 圖示與車道線顯示；修補會改動 panda 安全程式碼，僅供有人監督的測試。與作者的 ars510-radar 互為搭配。 _(模型、訓練與研究)_
 - **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — 在 Apple Silicon Mac 上測試 openpilot 駕駛模型（`driving_supercombo.onnx`）的效能（tinygrad Metal、onnxruntime CoreML 與 CPU），並附獨立的閉環橋接程式，讓模型在 MetaDrive 模擬器中自己轉向與控速，涵蓋車道維持、車流、緊急煞車與變換車道，不需編譯完整 openpilot；README 以中文為主。 _(模型、訓練與研究)_
 - **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — 可重現的分布偏移研究，對象是 openpilot v0.9.7 量產用的 `supercombo` 模型：在 CARLA 算繪的場景中，其不確定性輸出仍低於真實資料的 p95，等於「看不見」時不會發出訊號；而真實的夜間與眩光並不會讓它失準。 _(模型、訓練與研究)_
+- **[OpenPilot on the 2022+ Toyota Tundra](https://github.com/davispitts/OpenPilot-22-Tundra)** — 為 2022 年後 Toyota Tundra 的 openpilot 橫向控制所做的逆向工程與移植工作，其 EPS 強制使用 Toyota SecOC：不提取金鑰，而是透過 UDS 安裝只存在 RAM 中的簽章程式，借用 EPS 自身的 SecOC 編碼器簽署轉向訊框；目前只在備用 EPS 上做台架測試，尚未在行駛中的車輛驗證。 _(模型、訓練與研究)_
 - **[Sunnylink Wiki](https://github.com/vinnie291/sunnylink-wiki)** — sunnylink.wiki 上由社群維護的 sunnypilot 百科：整理設定、開關、支援車款與駕駛模型，另有互動式 3D 駕駛模擬器、遙測重播分析器與設定顧問。 _(文件與學習)_
 
 </details>
@@ -83,7 +84,7 @@
 | [sunnypilot](https://github.com/sunnypilot/sunnypilot) | openpilot 的分支 | MIT | 未載明 | [docs.sunnypilot.ai](https://docs.sunnypilot.ai/) · [社群論壇](https://community.sunnypilot.ai/) |
 | [FrogPilot](https://github.com/FrogAi/FrogPilot) | 社群主導的分支 | MIT | comma 3／3X | 安裝網址 `frogpilot.download` · [FrogPilot wiki](https://frogpilot.com/wiki/) |
 | [dragonpilot](https://github.com/dragonpilot/dragonpilot) | 以 openpilot 為基礎 | MIT | comma 3／3X 與 O3／O3L／O3XL；EON／C2 在 `d2` 分支 | [英文版 README](https://github.com/dragonpilot/dragonpilot/blob/pre-build/README_EN.md) |
-| [StarPilot](https://github.com/StarPilotHQ/StarPilot) | 自訂分支 | MIT；README 註明部分改編自 sunnypilot 的程式碼另有自訂授權聲明 | comma 3、3X、4 | [wiki.firestar.link](https://wiki.firestar.link) |
+| [StarPilot](https://github.com/StarPilotHQ/StarPilot)（已失效，404，檢查日期 2026-12-03） | 自訂分支 | MIT；README 註明部分改編自 sunnypilot 的程式碼另有自訂授權聲明 | comma 3、3X、4 | [wiki.firestar.link](https://wiki.firestar.link) |
 
 ## 官方核心（comma.ai）
 
@@ -154,6 +155,7 @@
 - **[opdash](https://github.com/Felixowns/opdash-repo)** — 本機儀表板，透過 SSH 從裝置拉下 openpilot 行程，把每條路線的片段拼成每顆鏡頭一支影片，並提供 PlotJuggler 風格的繪圖器，可畫出每個日誌欄位，與影片、地圖以及介入、脫離、警示與變換車道的時間軸同步；行程清單顯示介入比例與 GPS 軌跡，可選擇自動同步。
 - **[carrotdev (Turnlight matrix)](https://github.com/joongyu01/carrotdev)** — 整理 CarrotPilot 方向燈（Turnlight）功能在現代、起亞與 Genesis 各車型上哪些 CAN 路徑可用、哪些不可用的對照表，每一格都附依據與逐步測試方法；以網頁發布，README 為韓文。
 - **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — 完全在用戶端執行的網頁工具（GitHub Pages），掃描公開 openpilot 路線中無效的 `liveCalibration` 訊息：抓取路線的 qlog（沒有就改用 rlog），在瀏覽器內解壓與解碼，回報無效校正前最後一筆有效校正，若都正常則以最早的有效校正作為確認。
+- **[Panda white J2534](https://github.com/Meich3000/Panda-white-J2534-ODIS-DiagRA-more)** — Windows 上的 J2534（04.04）pass-thru 驅動程式，把 comma.ai white panda 變成 `PANDA_white` 診斷介面，供已授權的 ODIS、DiagRA-D、VC-Tool 與其他 J2534 軟體使用，可選擇 CAN 匯流排並讀取電瓶電壓；需要 debug 版的 panda 韌體。
 
 ## 行車紀錄、UI 與周邊
 
@@ -215,6 +217,7 @@
 - **[toyota-openpilot-research](https://github.com/ds-sebastian/toyota-openpilot-research)** — Toyota RAV4（TSS 2／2.5）上 openpilot 的研究筆記、資料摘要、圖表與修補：LTA（角度）橫向控制受什麼限制、LTA 與 LKA 扭力控制的比較，以及 openpilot 如何驅動儀表上的 LTA 圖示與車道線顯示；修補會改動 panda 安全程式碼，僅供有人監督的測試。與作者的 ars510-radar 互為搭配。
 - **[openpilot-bench](https://github.com/kofshower/openpilot-bench)** — 在 Apple Silicon Mac 上測試 openpilot 駕駛模型（`driving_supercombo.onnx`）的效能（tinygrad Metal、onnxruntime CoreML 與 CPU），並附獨立的閉環橋接程式，讓模型在 MetaDrive 模擬器中自己轉向與控速，涵蓋車道維持、車流、緊急煞車與變換車道，不需編譯完整 openpilot；README 以中文為主。
 - **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — 可重現的分布偏移研究，對象是 openpilot v0.9.7 量產用的 `supercombo` 模型：在 CARLA 算繪的場景中，其不確定性輸出仍低於真實資料的 p95，等於「看不見」時不會發出訊號；而真實的夜間與眩光並不會讓它失準。
+- **[OpenPilot on the 2022+ Toyota Tundra](https://github.com/davispitts/OpenPilot-22-Tundra)** — 為 2022 年後 Toyota Tundra 的 openpilot 橫向控制所做的逆向工程與移植工作，其 EPS 強制使用 Toyota SecOC：不提取金鑰，而是透過 UDS 安裝只存在 RAM 中的簽章程式，借用 EPS 自身的 SecOC 編碼器簽署轉向訊框；目前只在備用 EPS 上做台架測試，尚未在行駛中的車輛驗證。
 
 ## 文件與學習
 
