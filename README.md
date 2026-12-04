@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-119-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--03-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-120-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--04-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -28,17 +28,17 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-11-27 and 2026-12-03 (derived from git history).
+Added between 2026-11-28 and 2026-12-04 (derived from git history).
 
 - **[vamOS](https://github.com/commaai/vamOS)** — comma.ai's new operating system for the comma 3X and comma four, with scripts to build and flash the kernel and system images. _(Core (comma.ai))_
 - **[zhpilot](https://github.com/proyy/zhpilot)** — Community sunnypilot-based port for the Great Wall (GWM) Tank 500 (2022–26) and Haval Raptor (2023–24), published as a single-commit snapshot of sunnypilot's `release-tizi-staging` with its own params and data directories so it doesn't affect other installs; bench testing and learning only, not for road use; README in Chinese. _(Hardware & ports)_
 - **[vpphb](https://github.com/siigna/vpphb)** — KiCad pass-through harness box for Volvo / Polestar CMA cars (XC40, C40, Polestar 2) that sits inline on the VCU1 connector so a comma device can intercept Mid 1 CAN, with a fail-safe relay bypass when the ignition is off and transient / ESD protection; the `board-as-code` branch keeps the schematic as code with mutation-tested checks. _(Hardware & ports)_
 - **[VamOS (Asius)](https://github.com/asiusai/vamos)** — Fork of comma.ai's vamOS that serves as the device OS for the Asius v0, built around the Radxa Dragon Q6A to give openpilot an AGNOS-compatible environment without a screen or Android userspace. _(Hardware & ports)_
+- **[carrot-ioniq5n-patch](https://github.com/Golgory/carrot-ioniq5n-patch)** — Modular patch set (Korean docs) for CarrotPilot `carrot-wip` on the 2024 Hyundai Ioniq 5 N (ccNC, CAN-FD) that uses the car's stock-navigation ADASIS v2 CAN stream to drive ATC (automatic turn / lane-change control) and NOO (highway interchange and ramp-curve slowdown) without an external navigation app; it adds ramp messages to the Hyundai CAN-FD DBC and is applied from the Carrot web UI with pre-checks and automatic rollback. _(Hardware & ports)_
 - **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — All-client-side web app (GitHub Pages) that scans a public openpilot route for invalid `liveCalibration` messages: it fetches the route's qlogs (falling back to rlogs), decompresses and decodes them in the browser, and reports the last valid calibration before an invalid one, or the earliest valid calibration as an all-clear. _(CAN, DBC & data tools)_
 - **[Panda white J2534](https://github.com/Meich3000/Panda-white-J2534-ODIS-DiagRA-more)** — Windows J2534 (04.04) pass-thru driver that turns a comma.ai white panda into a `PANDA_white` diagnostic interface for licensed ODIS and DiagRA-D, VC-Tool and other J2534 software, with CAN bus selection and battery-voltage readout; needs a debug build of the panda firmware. _(CAN, DBC & data tools)_
 - **[comma.ai Home Assistant Integration](https://github.com/bscholer/home-assistant-comma-ai)** — Home Assistant custom integration, set up with your comma JWT, that tracks a comma device's GPS location on the map, adds sensor entities for device stats and usage, and shows the live road and driver cameras, the same stream as comma connect's camera button. _(Dashcam, UI & companions)_
 - **[Asius app](https://github.com/asiusai/app)** — Web, Android and iOS companion for Asius and compatible openpilot devices: Bluetooth pairing and settings, a terminal, sending navigation routes, live cameras over WebRTC, recorded-route playback with Cabana, Android Auto and CarPlay, with end-to-end encrypted relay and configurable self-hosted servers. _(Dashcam, UI & companions)_
-- **[StarPilot USB Recovery](https://github.com/StarPilotHQ/flash)** — Browser USB recovery page (desktop Chrome, also hosted at flash.firestar.link) for comma 3, 3X and current AGNOS devices, built on comma's USB programmer: flashes the AGNOS version pinned by the chosen StarPilot branch or any public GitHub openpilot fork, can wipe cache and userdata to a clean filesystem, and can preload SSH keys and Wi-Fi settings for first boot. Unavailable (404, checked 2026-12-01). _(Self-hosted backends & installers)_
 
 <details>
 <summary>6 more added this week</summary>
@@ -136,6 +136,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[zhpilot](https://github.com/proyy/zhpilot)** — Community sunnypilot-based port for the Great Wall (GWM) Tank 500 (2022–26) and Haval Raptor (2023–24), published as a single-commit snapshot of sunnypilot's `release-tizi-staging` with its own params and data directories so it doesn't affect other installs; bench testing and learning only, not for road use; README in Chinese.
 - **[vpphb](https://github.com/siigna/vpphb)** — KiCad pass-through harness box for Volvo / Polestar CMA cars (XC40, C40, Polestar 2) that sits inline on the VCU1 connector so a comma device can intercept Mid 1 CAN, with a fail-safe relay bypass when the ignition is off and transient / ESD protection; the `board-as-code` branch keeps the schematic as code with mutation-tested checks.
 - **[VamOS (Asius)](https://github.com/asiusai/vamos)** — Fork of comma.ai's vamOS that serves as the device OS for the Asius v0, built around the Radxa Dragon Q6A to give openpilot an AGNOS-compatible environment without a screen or Android userspace.
+- **[carrot-ioniq5n-patch](https://github.com/Golgory/carrot-ioniq5n-patch)** — Modular patch set (Korean docs) for CarrotPilot `carrot-wip` on the 2024 Hyundai Ioniq 5 N (ccNC, CAN-FD) that uses the car's stock-navigation ADASIS v2 CAN stream to drive ATC (automatic turn / lane-change control) and NOO (highway interchange and ramp-curve slowdown) without an external navigation app; it adds ramp messages to the Hyundai CAN-FD DBC and is applied from the Carrot web UI with pre-checks and automatic rollback.
 
 ## CAN, DBC & data tools
 
