@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-132-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--10-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-139-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--11-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,25 +28,31 @@
 
 ## 本週新增
 
-2026-12-04 至 2026-12-10 新增的條目（依 git 紀錄整理）。
+2026-12-05 至 2026-12-11 新增的條目（依 git 紀錄整理）。
 
 - **[ONIQPILOT](https://github.com/oniqpilot/openpilot)** — 衍生自 openpilot 與 CarrotPilot 的分支，僅供研究與模擬（離線紀錄分析、重播、通訊協定實驗與 UI 開發），不提供裝車或上路使用的說明；附網頁控制台，發行原始碼在 `release` 分支，README 為英文與韓文。 _(分支與發行版)_
 - **[RivPilot](https://github.com/mcflycodes/RivPilot)** — 給搭配 comma four 與 xnor 線組的第一代 Rivian R1T／R1S 用的實驗性個人分支，建立在 AdventurePilot 與 sunnypilot 之上（只在一台 R1T 上驗證）：加入 Rivian 速限輔助與速限新鮮度保護、本機紀錄與影片的行車封存工具、離線 OSM 停車標誌與號誌查詢，以及不參與駕駛的偵測器基準測試；README 表示在有經審核的正式版前不要安裝。 _(分支與發行版)_
 - **[c4op](https://github.com/83066/c4op)** — 個人維護的 comma four 分支（以 zoompilot／sunnypilot／openpilot 為基礎，預設分支 `op`），對象是 2023 年中國版、HW3 並開通 EAP 的 Tesla Model Y：openpilot 與原廠自動停車已有車主實測回饋，與 EAP 共存仍待修復，新編譯的韌體尚未上車驗證；README 為簡體中文，附建置與驗證狀態文件。 _(分支與發行版)_
 - **[narupilot](https://github.com/narupilot/narupilot)** — 新的獨立分支（MIT，韓文文件），直接以 sunnypilot 為上游，著重韓國道路與現代／起亞車款支援，同時保留原廠 openpilot 的使用體驗：分為 `upstream`、`dev`、`main` 三個通道，自家修改以帶版本與 SHA-256 的修補目錄套用；README 說明裝置適格性驗證、AGNOS 通道建置與實車部署都還沒有驗證或啟用。 _(分支與發行版)_
-- **[carrot-ioniq5n-patch](https://github.com/Golgory/carrot-ioniq5n-patch)** — 給 CarrotPilot `carrot-wip` 用於 2024 年式 Hyundai Ioniq 5 N（ccNC、CAN-FD）的模組化修補（韓文說明），利用原廠導航的 ADASIS v2 CAN 資料流驅動 ATC（自動轉彎／變換車道控制）與 NOO（高速公路交流道與匝道彎道減速），不需外部導航 App；會在 Hyundai CAN-FD DBC 中加入匝道訊息，並從 Carrot 網頁介面套用，具事前檢查與自動回復。 _(硬體與移植)_
+- **[cloudypilot](https://github.com/CHaucke89/cloudypilot)** — sunnypilot 的個人分支（MIT），README 警告這是可能不安全的分支：修改了包含轉向角限制在內的安全關鍵程式碼；自帶主畫面，顯示目前使用的模型、即時更新、裝置電源控制與快速開關。 _(分支與發行版)_
+- **[StarPilot-Mazda](https://github.com/duncanmcqueen/StarPilot-Mazda)** — 針對第二代 Mazda（2023 Mazda3）的 StarPilot（MIT）建置，加入 MoreTorque TI2 支援，並修正 always-on lateral（AOL）停車與熄火問題。 _(分支與發行版)_
 - **[Stop Assist for sunnypilot](https://github.com/TheGoldenV/sunnypilot-stop-assist)** — sunnypilot 縱向規劃器的實驗性掛鉤，處理前方無車時的停車（紅燈、停車標誌），僅在一台搭配 comma four 的 2021 年式 Hyundai Elantra（CN7，歐規）上測試：當模型的速度規劃收斂到停止點時，以等減速度曲線煞停到該點；只會增加煞車（有上限），且需啟用並搭配 Experimental 模式與 openpilot 縱向控制才會作用；測試以 117 次實錄停車重播驗證。 _(硬體與移植)_
 - **[xiaomi-mix2s-agnos-openpilot](https://github.com/luofeifei1994-netizen/xiaomi-mix2s-agnos-openpilot)** — 把 comma.ai AGNOS 20.8 與原生 openpilot 移植到小米 MIX 2S 手機（`polaris`，Snapdragon 845），MIT，README 為中文：以 LineageOS 為基礎的核心與映像建置腳本、全螢幕 `tizi` UI 與簡體中文在地化、透過 tinygrad 在 Adreno 630 GPU 上跑駕駛模型（自述每幀約 25.5 ms）、後鏡頭 Sony IMX363 的原生 `camerad` 驅動、可接 panda 的 USB-C OTG，以及 MetaDrive 硬體在迴路模擬；作者提醒僅供研究與模擬，不要用於公共道路駕駛。 _(硬體與移植)_
 - **[Kia XCeed CD LKA and LFA on Hyundai Legacy CAN](https://github.com/Laser8eam/xceed-review)** — 2021 年 Kia XCeed CD 的移植筆記（comma four，以 openpilot 0.11.3 為基礎的本地移植），記錄其各自獨立的車道維持輔助（LKA）與車道跟隨輔助（LFA）狀態在 Hyundai Legacy CAN 上如何呈現，附只接收的 Python 觀察程式與離線測試，並以設計問題的形式提給 openpilot 與 opendbc 維護者。 _(CAN、DBC 與資料工具)_
-- **[CN7 Replay Tools](https://github.com/TheGoldenV/cn7-replay-tools)** — 兩個處理 2021 年式 Hyundai Elantra（CN7）上 sunnypilot 的 comma four 紀錄檔的工具：一個 Processing 4 草稿程式，把遙測疊加層（誰在駕駛、由原始 CAN 解出的踏板與煞車壓力、轉向扭力、G 值、前車距離）燒進影片並匯出 MP4；以及一個單頁瀏覽器檢視器，把車輛自身前雷達的追蹤目標畫在影片與俯視圖上。 _(行車紀錄、UI 與周邊)_
 
 <details>
-<summary>本週另外新增 4 條</summary>
+<summary>本週另外新增 10 條</summary>
 
+- **[BluePilot lateral](https://github.com/BluePilotDev/bluepilot-lateral)** — 把 BluePilot 的 Ford 橫向控制做成函式庫（MIT），由 opendbc 分支掛載在 `opendbc/bluepilot_lateral/`：BluePilot 自己的橫向控制器與依轉向模組選用的韌體控制路徑、Ford 轉向模組對照表與辨識模組的讀取程序、CAN 訊息，以及對應的 panda 安全檢查。 _(CAN、DBC 與資料工具)_
+- **[CN7 Replay Tools](https://github.com/TheGoldenV/cn7-replay-tools)** — 兩個處理 2021 年式 Hyundai Elantra（CN7）上 sunnypilot 的 comma four 紀錄檔的工具：一個 Processing 4 草稿程式，把遙測疊加層（誰在駕駛、由原始 CAN 解出的踏板與煞車壓力、轉向扭力、G 值、前車距離）燒進影片並匯出 MP4；以及一個單頁瀏覽器檢視器，把車輛自身前雷達的追蹤目標畫在影片與俯視圖上。 _(行車紀錄、UI 與周邊)_
 - **[sunnypilot C4 Simplified Chinese UI](https://github.com/wise0759-commits/sunnypilot-c4-zh-cn)** — 非官方、鎖定版本的修補，為 comma four（C4／MICI）上的 sunnypilot 2026.002.004 提供簡體中文介面、高解析度中文字形圖集與適合小螢幕的文字排版；只改顯示層（不改控制），透過 SSH 安裝，具版本與校驗值檢查、備份與還原；README 為中文。 _(行車紀錄、UI 與周邊)_
 - **[naru studio (formerly Comma Dash Cam)](https://github.com/narupilot/studio)** — 早期階段的原生 macOS（Swift／SwiftUI）comma 裝置行車資料工作站，資料都在本機處理、對裝置唯讀：目前版本可把本機路線資料夾與 ZIP 編入持久的路線庫、整理 rlog／qlog 事件摘要並播放支援格式的影片；多鏡頭同步播放、遙測檢視、CAN／DBC 解碼、自訂版面與影片匯出仍在規劃中。 _(行車紀錄、UI 與周邊)_
 - **[CarrotHUD 3D](https://github.com/aabc88/carrot-hud-3d)** — Android App（Kotlin、Jetpack Compose、OpenGL ES 3.0；韓文文件），用 CarrotPilot（`k8` 分支）資料繪製橫向的 3D 鳥瞰行車 HUD，直接連到 comma 4 既有的 7000 埠 `/ws/compact_state` WebSocket，裝置上不需另外安裝，並結合 Naver Navi 的逐向導航與測速照相提醒；附可在電腦上測試的模擬與行車紀錄回放伺服器。 _(行車紀錄、UI 與周邊)_
+- **[Carrot HA (Volkswagen MEB)](https://github.com/helico717/carrot-ha)** — Home Assistant 整合與儀表板（MIT 類授權），從執行 carrotpilot 的 comma 收集 Volkswagen MEB 車款的車輛資料：行駛路線、電量、充電估算紀錄與 14 天電池歷史，另有可檢視與調整 carrotpilot 參數並附 wiki 說明的卡片；不提供遠端控制車輛。由 ID.4 的設定一般化而來；README 為韓文，另有英文版。 _(行車紀錄、UI 與周邊)_
+- **[Carrot Web Live Demo](https://github.com/joongyu01/Pilot_Demo)** — carrotpilot 的 Carrot Web 設定介面的非官方瀏覽器展示（MIT），不需裝置：以上游 `selfdrive/carrot/web` 建置網頁介面，並用 Pyodide 在瀏覽器內執行上游 aiohttp 伺服器，涵蓋 `carrot-wip` 與一個開發分支，分支更新時由 GitHub Actions 重新建置。 _(行車紀錄、UI 與周邊)_
 - **[openpilot-coreml-iphone](https://github.com/workcaominh-gif/openpilot-coreml-iphone)** — 把 openpilot v0.11.0 駕駛視覺模型從 ONNX 轉成 Core ML 並在 iPhone 鏡頭畫面上執行的紀錄與程式碼：含自訂運算子轉換器、把 YUV 打包放進 Core ML 圖的轉換腳本、鏡頭到模型的透視轉換、車道線、路緣、前車與路徑帶的輸出解碼、Swift 參考檔、comma2k19 示範影片、iPhone 15 Pro 上模型階段 p50 4.1 ms，以及在隱藏狀態上加碰撞判斷頭的負面結果。 _(模型、訓練與研究)_
+- **[comma model reports](https://github.com/commaai/model_reports)** — comma.ai 公開的評估報告，涵蓋隨 openpilot 發布的駕駛模型與駕駛監控模型，以每個模型一個報告資料夾的索引形式放在 commaai.github.io/model_reports。 _(模型、訓練與研究)_
+- **[sunnypilot.speedlimits (Smartspeed)](https://github.com/cristianku/sunnypilot.smartspeed)** — 在 comma 4 上為 sunnypilot 做鏡頭辨識速限的研究專案（MIT）：小型神經網路從道路鏡頭讀取瑞士速限標誌，再由決策層決定要維持的車速；包含標註標誌用的行程審查網站，以及訓練網路並部署到車上的工具。 _(模型、訓練與研究)_
 
 </details>
 
@@ -117,6 +123,8 @@
 - **[RivPilot](https://github.com/mcflycodes/RivPilot)** — 給搭配 comma four 與 xnor 線組的第一代 Rivian R1T／R1S 用的實驗性個人分支，建立在 AdventurePilot 與 sunnypilot 之上（只在一台 R1T 上驗證）：加入 Rivian 速限輔助與速限新鮮度保護、本機紀錄與影片的行車封存工具、離線 OSM 停車標誌與號誌查詢，以及不參與駕駛的偵測器基準測試；README 表示在有經審核的正式版前不要安裝。
 - **[c4op](https://github.com/83066/c4op)** — 個人維護的 comma four 分支（以 zoompilot／sunnypilot／openpilot 為基礎，預設分支 `op`），對象是 2023 年中國版、HW3 並開通 EAP 的 Tesla Model Y：openpilot 與原廠自動停車已有車主實測回饋，與 EAP 共存仍待修復，新編譯的韌體尚未上車驗證；README 為簡體中文，附建置與驗證狀態文件。
 - **[narupilot](https://github.com/narupilot/narupilot)** — 新的獨立分支（MIT，韓文文件），直接以 sunnypilot 為上游，著重韓國道路與現代／起亞車款支援，同時保留原廠 openpilot 的使用體驗：分為 `upstream`、`dev`、`main` 三個通道，自家修改以帶版本與 SHA-256 的修補目錄套用；README 說明裝置適格性驗證、AGNOS 通道建置與實車部署都還沒有驗證或啟用。
+- **[cloudypilot](https://github.com/CHaucke89/cloudypilot)** — sunnypilot 的個人分支（MIT），README 警告這是可能不安全的分支：修改了包含轉向角限制在內的安全關鍵程式碼；自帶主畫面，顯示目前使用的模型、即時更新、裝置電源控制與快速開關。
+- **[StarPilot-Mazda](https://github.com/duncanmcqueen/StarPilot-Mazda)** — 針對第二代 Mazda（2023 Mazda3）的 StarPilot（MIT）建置，加入 MoreTorque TI2 支援，並修正 always-on lateral（AOL）停車與熄火問題。
 
 ## 硬體與移植
 
@@ -162,6 +170,7 @@
 - **[op-calibration-reading-tool](https://github.com/ophwug/op-calibration-reading-tool)** — 完全在用戶端執行的網頁工具（GitHub Pages），掃描公開 openpilot 路線中無效的 `liveCalibration` 訊息：抓取路線的 qlog（沒有就改用 rlog），在瀏覽器內解壓與解碼，回報無效校正前最後一筆有效校正，若都正常則以最早的有效校正作為確認。
 - **[Panda white J2534](https://github.com/Meich3000/Panda-white-J2534-ODIS-DiagRA-more)** — Windows 上的 J2534（04.04）pass-thru 驅動程式，把 comma.ai white panda 變成 `PANDA_white` 診斷介面，供已授權的 ODIS、DiagRA-D、VC-Tool 與其他 J2534 軟體使用，可選擇 CAN 匯流排並讀取電瓶電壓；需要 debug 版的 panda 韌體。
 - **[Kia XCeed CD LKA and LFA on Hyundai Legacy CAN](https://github.com/Laser8eam/xceed-review)** — 2021 年 Kia XCeed CD 的移植筆記（comma four，以 openpilot 0.11.3 為基礎的本地移植），記錄其各自獨立的車道維持輔助（LKA）與車道跟隨輔助（LFA）狀態在 Hyundai Legacy CAN 上如何呈現，附只接收的 Python 觀察程式與離線測試，並以設計問題的形式提給 openpilot 與 opendbc 維護者。
+- **[BluePilot lateral](https://github.com/BluePilotDev/bluepilot-lateral)** — 把 BluePilot 的 Ford 橫向控制做成函式庫（MIT），由 opendbc 分支掛載在 `opendbc/bluepilot_lateral/`：BluePilot 自己的橫向控制器與依轉向模組選用的韌體控制路徑、Ford 轉向模組對照表與辨識模組的讀取程序、CAN 訊息，以及對應的 panda 安全檢查。
 
 ## 行車紀錄、UI 與周邊
 
@@ -192,6 +201,8 @@
 - **[sunnypilot C4 Simplified Chinese UI](https://github.com/wise0759-commits/sunnypilot-c4-zh-cn)** — 非官方、鎖定版本的修補，為 comma four（C4／MICI）上的 sunnypilot 2026.002.004 提供簡體中文介面、高解析度中文字形圖集與適合小螢幕的文字排版；只改顯示層（不改控制），透過 SSH 安裝，具版本與校驗值檢查、備份與還原；README 為中文。
 - **[naru studio (formerly Comma Dash Cam)](https://github.com/narupilot/studio)** — 早期階段的原生 macOS（Swift／SwiftUI）comma 裝置行車資料工作站，資料都在本機處理、對裝置唯讀：目前版本可把本機路線資料夾與 ZIP 編入持久的路線庫、整理 rlog／qlog 事件摘要並播放支援格式的影片；多鏡頭同步播放、遙測檢視、CAN／DBC 解碼、自訂版面與影片匯出仍在規劃中。
 - **[CarrotHUD 3D](https://github.com/aabc88/carrot-hud-3d)** — Android App（Kotlin、Jetpack Compose、OpenGL ES 3.0；韓文文件），用 CarrotPilot（`k8` 分支）資料繪製橫向的 3D 鳥瞰行車 HUD，直接連到 comma 4 既有的 7000 埠 `/ws/compact_state` WebSocket，裝置上不需另外安裝，並結合 Naver Navi 的逐向導航與測速照相提醒；附可在電腦上測試的模擬與行車紀錄回放伺服器。
+- **[Carrot HA (Volkswagen MEB)](https://github.com/helico717/carrot-ha)** — Home Assistant 整合與儀表板（MIT 類授權），從執行 carrotpilot 的 comma 收集 Volkswagen MEB 車款的車輛資料：行駛路線、電量、充電估算紀錄與 14 天電池歷史，另有可檢視與調整 carrotpilot 參數並附 wiki 說明的卡片；不提供遠端控制車輛。由 ID.4 的設定一般化而來；README 為韓文，另有英文版。
+- **[Carrot Web Live Demo](https://github.com/joongyu01/Pilot_Demo)** — carrotpilot 的 Carrot Web 設定介面的非官方瀏覽器展示（MIT），不需裝置：以上游 `selfdrive/carrot/web` 建置網頁介面，並用 Pyodide 在瀏覽器內執行上游 aiohttp 伺服器，涵蓋 `carrot-wip` 與一個開發分支，分支更新時由 GitHub Actions 重新建置。
 
 ## 自架後端與安裝工具
 
@@ -229,6 +240,8 @@
 - **[supercombo-blindspot](https://github.com/yusufdxb/supercombo-blindspot)** — 可重現的分布偏移研究，對象是 openpilot v0.9.7 量產用的 `supercombo` 模型：在 CARLA 算繪的場景中，其不確定性輸出仍低於真實資料的 p95，等於「看不見」時不會發出訊號；而真實的夜間與眩光並不會讓它失準。
 - **[OpenPilot on the 2022+ Toyota Tundra](https://github.com/davispitts/OpenPilot-22-Tundra)** — 為 2022 年後 Toyota Tundra 的 openpilot 橫向控制所做的逆向工程與移植工作，其 EPS 強制使用 Toyota SecOC：不提取金鑰，而是透過 UDS 安裝只存在 RAM 中的簽章程式，借用 EPS 自身的 SecOC 編碼器簽署轉向訊框；目前只在備用 EPS 上做台架測試，尚未在行駛中的車輛驗證。已失效（404，檢查日期 2026-12-10）。
 - **[openpilot-coreml-iphone](https://github.com/workcaominh-gif/openpilot-coreml-iphone)** — 把 openpilot v0.11.0 駕駛視覺模型從 ONNX 轉成 Core ML 並在 iPhone 鏡頭畫面上執行的紀錄與程式碼：含自訂運算子轉換器、把 YUV 打包放進 Core ML 圖的轉換腳本、鏡頭到模型的透視轉換、車道線、路緣、前車與路徑帶的輸出解碼、Swift 參考檔、comma2k19 示範影片、iPhone 15 Pro 上模型階段 p50 4.1 ms，以及在隱藏狀態上加碰撞判斷頭的負面結果。
+- **[comma model reports](https://github.com/commaai/model_reports)** — comma.ai 公開的評估報告，涵蓋隨 openpilot 發布的駕駛模型與駕駛監控模型，以每個模型一個報告資料夾的索引形式放在 commaai.github.io/model_reports。
+- **[sunnypilot.speedlimits (Smartspeed)](https://github.com/cristianku/sunnypilot.smartspeed)** — 在 comma 4 上為 sunnypilot 做鏡頭辨識速限的研究專案（MIT）：小型神經網路從道路鏡頭讀取瑞士速限標誌，再由決策層決定要維持的車速；包含標註標誌用的行程審查網站，以及訓練網路並部署到車上的工具。
 
 ## 文件與學習
 
