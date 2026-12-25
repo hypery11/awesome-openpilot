@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-174-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--24-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-179-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--25-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,31 +28,30 @@
 
 ## 本週新增
 
-2026-12-18 至 2026-12-24 新增的條目（依 git 紀錄整理）。
+2026-12-19 至 2026-12-25 新增的條目（依 git 紀錄整理）。
 
-- **[vqn pilot](https://github.com/vqndev/vqn-pilot)** — 個人用 openpilot 1.0 建置（MIT），針對改裝 raayyy 6x 轉向齒條與 StarPilot 元件的十代 Honda Accord（2018–2022）搭配 comma 3X；未提供支援，僅供參考。 _(分支與發行版)_
-- **[openpilot for Škoda Superb Mk4](https://github.com/empatidf/openpilot)** — 實驗性 openpilot 0.11.3 分支（MIT），為 Škoda Superb Mk4（2024+，MQB Evo GEN2，底盤代號 `NZ`）加入轉向支援；油門、煞車與緊急煞車維持原車 ACC。 _(分支與發行版)_
-- **[openpilot longitudinal for Subaru](https://github.com/mpurnell1/subaru-long)** — 社群分支與各車款進度整理，為 Subaru 車系提供 openpilot 縱向控制（油門與煞車），同時維護原版 openpilot 與 sunnypilot 兩種版本。 _(分支與發行版)_
 - **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — 衍生自 openpilot 的開源駕駛平台（MIT），整合功能安全、預期功能安全（SOTIF）、資安、AI 安全與持續更新的安全論證（living safety case），並保留廣泛車款相容性。 _(分支與發行版)_
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — 以 openpilot 0.11.2 為基礎的獨立分支（alpha 階段），支援舊款 Tesla Model S 與 Model X：Autopilot 1、Pre-Autopilot 的 Model S，以及 Autopilot 2／2.5（beta），可在 comma 3X 與 comma 4 上執行，並納入 FrogPilot、Tinkla、NotAutopilot 與 Jetlink 的部分功能。 _(分支與發行版)_
+- **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — 以 sunnypilot 為基礎的 openpilot 分支（Python，MIT），針對 Rivian R1T 與 R1S，提供角度轉向控制、Enhanced MADS 與速限跟隨；README 仍是 sunnypilot 原版，Rivian 相關內容請看儲存庫描述與提交紀錄。 _(分支與發行版)_
 - **[openpilot steering on the 2022+ Tundra (SecOC)](https://github.com/davispitts/openpilot-tundra-secoc)** — 修補 2022 年式起 Toyota Tundra 受 SecOC 保護的轉向機、使其接受 openpilot 轉向的紀錄與工具（Python，MIT）；作者表示 2026-12-19 完成首次上路，僅限橫向控制。不含 Toyota 韌體與金鑰，README 警告操作失誤可能讓轉向機失去動力輔助。 _(硬體與移植)_
 - **[openpilot on the ARCFOX Kaola S (2024)](https://github.com/meichuanxiang/kaola-s-openpilot)** — 在 2024 年式極狐考拉 S 上執行 CarrotPilot V9 的實驗性移植（MIT，簡體中文文件），使用筆電、USB 相機與 CAN 小板：包含程式碼、韌體修補、接線、標定與逐步教學。openpilot 負責轉向，跟車仍由原廠 ACC 處理；只在一輛車上測試過，且沒有駕駛監控。 _(硬體與移植)_
-- **[hk-road-data](https://github.com/rayduui/hk-road-data)** — 每月將香港運輸署道路資料轉換為小型離線檔案，供 sunnypilot 警示與顯示使用。 _(CAN、DBC 與資料工具)_
 - **[rlogscan](https://github.com/mlouielu/rlogscan)** — 大量讀取 openpilot rlog 的命令列工具與 Python 函式庫（BSD-3-Clause-Clear）：可用車輛自己的 DBC 或自訂位元解碼 CAN，也能依名稱讀取任何 openpilot 訊息，資料來源可以是自己的路線或 commaCarSegments。 _(CAN、DBC 與資料工具)_
+- **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — 以唯讀方式逆向 2019 年 Peugeot 308 II（T9，手排）擋風玻璃攝影機的 CAN 連線，為日後移植打底：包含接頭腳位、量測數據，以及被動監聽分接器的 KiCad 電路圖。目前還不是可用的移植。 _(CAN、DBC 與資料工具)_
+- **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — 以一台執行 sunnypilot 的 2025 年 Toyota RAV4，比對社群 ARS510 雷達研究的工作筆記、掃描腳本（Python）與佐證資料，也包含相關 opendbc PR 的重播驗證。 _(CAN、DBC 與資料工具)_
+- **[AmapNavi SR](https://github.com/yuzucheng/amapnavi-sr)** — 面向 openpilot／CarrotPilot（comma 3/3X）的 Android 車機與手機應用（Kotlin），將即時 3D 智駕 SR 視覺感知、規劃軌跡、周圍車輛與盲區雷達與高德地圖即時車道級導航融合呈現。 _(行車紀錄、UI 與周邊)_
 
 <details>
-<summary>本週另外新增 10 條</summary>
+<summary>本週另外新增 9 條</summary>
 
-- **[AmapNavi SR](https://github.com/yuzucheng/amapnavi-sr)** — 面向 openpilot／CarrotPilot（comma 3/3X）的 Android 車機與手機應用（Kotlin），將即時 3D 智駕 SR 視覺感知、規劃軌跡、周圍車輛與盲區雷達與高德地圖即時車道級導航融合呈現。 _(行車紀錄、UI 與周邊)_
 - **[comma-telemetry](https://github.com/JBassett/comma-telemetry)** — 把 comma 裝置上的車輛與 openpilot 資料送到 Home Assistant（Python，MIT），只讀取車輛本來就在 CAN 上廣播的內容，不需 OBD 接頭或 openpilot 分支：位置、openpilot 狀態、駕駛統計與裝置健康狀況，有車輛設定檔的車型（Ford F-150 Lightning）另有電池與充電資料；可選擇轉送至 A Better Routeplanner。 _(行車紀錄、UI 與周邊)_
 - **[StarPilot for Home Assistant](https://github.com/natehuby76/starpilot-home-assistant)** — 給執行 StarPilot（含 Galaxy）的 comma 裝置使用的 Home Assistant 整合（MIT，可用 HACS 安裝）：到家前自動開暖氣與燈光、點按後才會動作的車庫門提示、停車位置、行程摘要、裝置與電瓶警示，並可選擇備份行車紀錄檔。 _(行車紀錄、UI 與周邊)_
 - **[C3 Mirror](https://github.com/yuzucheng/C3Mirror)** — 把 comma three 的 openpilot 畫面透過區網投到 Android 車機、手機或 iPhone 的 App 與裝置端服務（MIT，簡體中文文件），在相容的分支上可反向觸控。連線不需配對或密碼，請只在自己控制的網路使用。 _(行車紀錄、UI 與周邊)_
+- **[HUD Lab](https://github.com/greinermachine/hud-lab)** — 瀏覽器示範（JavaScript），用錄製的行車資料把 openpilot 的預測路徑畫成擋風玻璃 HUD，有路徑帶、時間點與 3 秒預覽三種樣式；不會存取你的攝影機。 _(行車紀錄、UI 與周邊)_
 - **[unchained](https://github.com/pfeiferj/unchained)** — 把 comma 裝置的錄影單向備份到自己電腦的工具（Go，MIT）：兩端執行同一個用戶端，檔案透過加密的 WebRTC 直接傳輸，刪除動作不會同步。 _(自架後端與安裝工具)_
 - **[DP Installer](https://github.com/herizon1054/Dpinstaller)** — Android App（Kotlin，MIT），用手機透過 USB ADB 把 openpilot 或各家分支安裝到 comma 3、3X 或 4，不需要電腦；經你同意後可刷入分支所需的 AGNOS 版本，也能還原先前的安裝。 _(自架後端與安裝工具)_
-- **[NMPC lateral control on Nissan Leaf](https://github.com/Sanaznor71/openpilot-nmpc-lateral-control-nissan-leaf)** — 非線性模型預測控制（NMPC）橫向路徑追蹤專案（Python、CasADi/Ipopt），於 comma 3X 搭配 openpilot/FrogPilot 在 2025 Nissan Leaf 實車道路測試。 _(模型、訓練與研究)_
-- **[npu-convert](https://github.com/asiusai/npu-convert)** — Python 工具，用來為 Asius Hexagon DSP NPU 轉換、校準、量化與評分 openpilot 模型（`big.safetensors` 與 `monitoring.safetensors`）。 _(模型、訓練與研究)_
 - **[fs-openpilot](https://github.com/okaynils/fs-openpilot)** — 針對 Formula Student Driverless（方程式學生無人車）微調 openpilot 端對端駕駛模型：輸入相機畫面即輸出可行駛路徑與錐桶偵測，無需地圖或 SLAM，並附模擬工具。 _(模型、訓練與研究)_
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — 依 BluePilot Discord 上 Ford 車主評論（2026-11-01 至 12-22）為 openpilot／sunnypilot 駕駛模型排名的網頁，較新的評論權重較高，可依車型與模型大小篩選；未附授權檔。 _(模型、訓練與研究)_
+- **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。 _(模型、訓練與研究)_
 
 </details>
 
@@ -134,6 +133,7 @@
 - **[openpilot longitudinal for Subaru](https://github.com/mpurnell1/subaru-long)** — 社群分支與各車款進度整理，為 Subaru 車系提供 openpilot 縱向控制（油門與煞車），同時維護原版 openpilot 與 sunnypilot 兩種版本。
 - **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — 衍生自 openpilot 的開源駕駛平台（MIT），整合功能安全、預期功能安全（SOTIF）、資安、AI 安全與持續更新的安全論證（living safety case），並保留廣泛車款相容性。
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — 以 openpilot 0.11.2 為基礎的獨立分支（alpha 階段），支援舊款 Tesla Model S 與 Model X：Autopilot 1、Pre-Autopilot 的 Model S，以及 Autopilot 2／2.5（beta），可在 comma 3X 與 comma 4 上執行，並納入 FrogPilot、Tinkla、NotAutopilot 與 Jetlink 的部分功能。
+- **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — 以 sunnypilot 為基礎的 openpilot 分支（Python，MIT），針對 Rivian R1T 與 R1S，提供角度轉向控制、Enhanced MADS 與速限跟隨；README 仍是 sunnypilot 原版，Rivian 相關內容請看儲存庫描述與提交紀錄。
 
 ## 硬體與移植
 
@@ -187,6 +187,8 @@
 - **[BluePilot lateral](https://github.com/BluePilotDev/bluepilot-lateral)** — 把 BluePilot 的 Ford 橫向控制做成函式庫（MIT），由 opendbc 分支掛載在 `opendbc/bluepilot_lateral/`：BluePilot 自己的橫向控制器與依轉向模組選用的韌體控制路徑、Ford 轉向模組對照表與辨識模組的讀取程序、CAN 訊息，以及對應的 panda 安全檢查。
 - **[hk-road-data](https://github.com/rayduui/hk-road-data)** — 每月將香港運輸署道路資料轉換為小型離線檔案，供 sunnypilot 警示與顯示使用。
 - **[rlogscan](https://github.com/mlouielu/rlogscan)** — 大量讀取 openpilot rlog 的命令列工具與 Python 函式庫（BSD-3-Clause-Clear）：可用車輛自己的 DBC 或自訂位元解碼 CAN，也能依名稱讀取任何 openpilot 訊息，資料來源可以是自己的路線或 commaCarSegments。
+- **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — 以唯讀方式逆向 2019 年 Peugeot 308 II（T9，手排）擋風玻璃攝影機的 CAN 連線，為日後移植打底：包含接頭腳位、量測數據，以及被動監聽分接器的 KiCad 電路圖。目前還不是可用的移植。
+- **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — 以一台執行 sunnypilot 的 2025 年 Toyota RAV4，比對社群 ARS510 雷達研究的工作筆記、掃描腳本（Python）與佐證資料，也包含相關 opendbc PR 的重播驗證。
 
 ## 行車紀錄、UI 與周邊
 
@@ -227,6 +229,7 @@
 - **[comma-telemetry](https://github.com/JBassett/comma-telemetry)** — 把 comma 裝置上的車輛與 openpilot 資料送到 Home Assistant（Python，MIT），只讀取車輛本來就在 CAN 上廣播的內容，不需 OBD 接頭或 openpilot 分支：位置、openpilot 狀態、駕駛統計與裝置健康狀況，有車輛設定檔的車型（Ford F-150 Lightning）另有電池與充電資料；可選擇轉送至 A Better Routeplanner。
 - **[StarPilot for Home Assistant](https://github.com/natehuby76/starpilot-home-assistant)** — 給執行 StarPilot（含 Galaxy）的 comma 裝置使用的 Home Assistant 整合（MIT，可用 HACS 安裝）：到家前自動開暖氣與燈光、點按後才會動作的車庫門提示、停車位置、行程摘要、裝置與電瓶警示，並可選擇備份行車紀錄檔。
 - **[C3 Mirror](https://github.com/yuzucheng/C3Mirror)** — 把 comma three 的 openpilot 畫面透過區網投到 Android 車機、手機或 iPhone 的 App 與裝置端服務（MIT，簡體中文文件），在相容的分支上可反向觸控。連線不需配對或密碼，請只在自己控制的網路使用。
+- **[HUD Lab](https://github.com/greinermachine/hud-lab)** — 瀏覽器示範（JavaScript），用錄製的行車資料把 openpilot 的預測路徑畫成擋風玻璃 HUD，有路徑帶、時間點與 3 秒預覽三種樣式；不會存取你的攝影機。
 
 ## 自架後端與安裝工具
 
@@ -276,6 +279,7 @@
 - **[npu-convert](https://github.com/asiusai/npu-convert)** — Python 工具，用來為 Asius Hexagon DSP NPU 轉換、校準、量化與評分 openpilot 模型（`big.safetensors` 與 `monitoring.safetensors`）。
 - **[fs-openpilot](https://github.com/okaynils/fs-openpilot)** — 針對 Formula Student Driverless（方程式學生無人車）微調 openpilot 端對端駕駛模型：輸入相機畫面即輸出可行駛路徑與錐桶偵測，無需地圖或 SLAM，並附模擬工具。
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — 依 BluePilot Discord 上 Ford 車主評論（2026-11-01 至 12-22）為 openpilot／sunnypilot 駕駛模型排名的網頁，較新的評論權重較高，可依車型與模型大小篩選；未附授權檔。
+- **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。
 
 ## 文件與學習
 
