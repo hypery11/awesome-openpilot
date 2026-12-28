@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-179-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--25-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-184-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--28-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -28,30 +28,34 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-12-19 and 2026-12-25 (derived from git history).
+Added between 2026-12-22 and 2026-12-28 (derived from git history).
 
 - **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — Open-source driving platform (MIT) derived from openpilot that integrates functional safety, SOTIF, cybersecurity, AI safety and a living safety case with transparent engineering assurance while preserving broad vehicle compatibility. _(Forks & distributions)_
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — Independent openpilot 0.11.2 fork (alpha) for legacy Tesla Model S and Model X: Autopilot 1, Pre-Autopilot Model S and Autopilot 2 / 2.5 (beta) on the comma 3X and comma 4, with elements from FrogPilot, Tinkla, NotAutopilot and Jetlink. _(Forks & distributions)_
 - **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — sunnypilot-based openpilot fork (Python, MIT) for the Rivian R1T and R1S, with angle steering, Enhanced MADS and speed limit following; the README is still the stock sunnypilot one, so check the repo description and commits for the Rivian work. _(Forks & distributions)_
 - **[openpilot steering on the 2022+ Tundra (SecOC)](https://github.com/davispitts/openpilot-tundra-secoc)** — Write-up and tools (Python, MIT) for patching the SecOC-protected steering rack of a 2022+ Toyota Tundra so it accepts openpilot steering; the author reports a first drive on 2026-12-19, lateral only. Toyota firmware and keys are not included, and the README warns that a mistake can leave the rack without power assist. _(Hardware & ports)_
 - **[openpilot on the ARCFOX Kaola S (2024)](https://github.com/meichuanxiang/kaola-s-openpilot)** — Experimental CarrotPilot V9 port (MIT, docs in Chinese) that runs on a laptop with USB cameras and a CAN board: code, firmware patches, wiring, calibration and a step-by-step guide. Steers while the stock ACC keeps handling following; tested on one car, with no driver monitoring. _(Hardware & ports)_
+- **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — Root-cause analysis and device-side patch (with Python scan scripts) that makes the steering-wheel follow-distance button select openpilot's longitudinal personality (relaxed / standard / aggressive) on a 2025 Toyota RAV4 (ICE) running sunnypilot, based on a scan of 658 rlog segments. _(Hardware & ports)_
 - **[rlogscan](https://github.com/mlouielu/rlogscan)** — Command-line tool and Python library (BSD-3-Clause-Clear) that reads openpilot rlogs at scale: CAN decoded through the car's own DBC or bits you define, and any openpilot message by name, over your own routes or commaCarSegments. _(CAN, DBC & data tools)_
 - **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — Read-only reverse engineering of the windscreen camera's CAN connection on a 2019 Peugeot 308 II (T9, manual gearbox), as groundwork for a future port: connector pinout, measurements and a KiCad schematic for a passive listen-only tap. Not a working port. _(CAN, DBC & data tools)_
 - **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — Working notes, scan scripts (Python) and evidence from checking community ARS510 radar research against a 2025 Toyota RAV4 running sunnypilot, including a replay of the related opendbc pull request. _(CAN, DBC & data tools)_
-- **[AmapNavi SR](https://github.com/yuzucheng/amapnavi-sr)** — Android head-unit and phone app (Kotlin) fusing openpilot / CarrotPilot (comma 3/3X) live 3D Surround Reality perception, trajectory, nearby vehicles, and blind-spot radar with Amap (Gaode) real-time lane-level navigation. _(Dashcam, UI & companions)_
 
 <details>
-<summary>9 more added this week</summary>
+<summary>13 more added this week</summary>
 
+- **[2018 Honda Odyssey CAN map](https://github.com/Swieter/honda-odyssey-2018-can)** — CAN map for the US 2018 Honda Odyssey (Python, MIT) as DBC, JSON and CSV with a definition, value list and status per signal, built from about 20 hours of comma four recordings: 78 powertrain-bus messages with 259 signals, plus the radar bus. _(CAN, DBC & data tools)_
 - **[comma-telemetry](https://github.com/JBassett/comma-telemetry)** — Sends vehicle and openpilot data from a comma device to Home Assistant (Python, MIT) by reading what the car already broadcasts on CAN, with no OBD dongle or openpilot fork: location, openpilot state, drive statistics and device health, plus battery and charging data where a vehicle profile exists (Ford F-150 Lightning); optional A Better Routeplanner export. _(Dashcam, UI & companions)_
 - **[StarPilot for Home Assistant](https://github.com/natehuby76/starpilot-home-assistant)** — Home Assistant integration (MIT, HACS) for a comma running StarPilot with Galaxy: arrival automations for heat and lights, a garage prompt that only acts on a tap, parked location, drive summaries, device and battery alerts, and optional drive log copies. _(Dashcam, UI & companions)_
 - **[C3 Mirror](https://github.com/yuzucheng/C3Mirror)** — Android and iOS apps plus a device-side service (MIT, docs in Chinese) that mirror the comma three's openpilot screen over the local network, with touch control on compatible forks. There is no pairing or password, so use it only on a network you control. _(Dashcam, UI & companions)_
 - **[HUD Lab](https://github.com/greinermachine/hud-lab)** — Browser demo (JavaScript) that draws openpilot's predicted path as a windshield HUD in three styles (ribbon, time dots and a 3-second preview), using recorded drive data; it never accesses your camera. _(Dashcam, UI & companions)_
+- **[openpilot in-car dashboard](https://github.com/Swieter/openpilot-in-car-dashboard)** — Local in-car dashboard (HTML, MIT) that runs on the comma device and shows live openpilot driving data on an iPad or iPhone over the comma's Wi-Fi, or replays recorded drives on a computer; no cloud or account. Built for a 2018 Honda Odyssey; the Honda-specific parts only fit that van and close relatives. _(Dashcam, UI & companions)_
 - **[unchained](https://github.com/pfeiferj/unchained)** — One-way backup of comma device recordings to your own computer (Go, MIT): the same client runs on both ends and sends files directly over encrypted WebRTC, and deletions never propagate. _(Self-hosted backends & installers)_
 - **[DP Installer](https://github.com/herizon1054/Dpinstaller)** — Android app (Kotlin, MIT) that installs openpilot or a fork on a comma 3, 3X or 4 from a phone over USB ADB, without a computer; it can flash the AGNOS version a branch needs after you confirm, and restore the previous install. _(Self-hosted backends & installers)_
+- **[BogPilot self-hosted installer](https://github.com/BogPilot/self-hosted-installer)** — Builds and serves your own comma custom-software installer site (Python standard library, MIT) for any GitHub owner, repository name and branch, working around installer.comma.ai only cloning repositories named `openpilot`; from the BogPilot project. _(Self-hosted backends & installers)_
 - **[fs-openpilot](https://github.com/okaynils/fs-openpilot)** — Fine-tunes openpilot's end-to-end driving model for Formula Student Driverless (camera frames in, drivable path and cone detections out, without a map or SLAM), with simulation tooling. _(Models, training & research)_
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — Web page ranking openpilot / sunnypilot driving models from Ford owners' reviews in the BluePilot Discord (Nov 1 – Dec 22, 2026), weighted towards recent reviews and filterable by vehicle type and model size; no license file. _(Models, training & research)_
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — Shadow-mode vision pipeline (Python, MIT) that runs openpilot's `driving_supercombo.onnx` alongside YOLO26s object tracking on a PC GPU, fed by an Android phone camera or the MetaDrive simulator; advisory only, with no control of a real car. _(Models, training & research)_
+- **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — Runs openpilot's end-to-end driving model (Scarab or Springbok from openpilot 1.0) as a ROS 2 node on an Autoware vehicle: one front camera in, a planned trajectory out, no comma device needed (Python, Apache-2.0). Shadow mode only; not validated for vehicle control. _(Models, training & research)_
 
 </details>
 
@@ -163,6 +167,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[Nissan Z (RZ34) openpilot port](https://github.com/dkiiv/nissan-z-openpilot)** — Work-in-progress research repo for getting openpilot to steer a 2023+ Nissan Z (RZ34) by commanding the EPS rack's steer frame directly on the rack's CAN bus (the same approach as VW rack retrofits); as of 2026-12-15 it holds findings from the factory service manuals, TSBs and wiring diagrams, and concludes direct-rack injection is the path because the EPS has no LKA config item.
 - **[openpilot steering on the 2022+ Tundra (SecOC)](https://github.com/davispitts/openpilot-tundra-secoc)** — Write-up and tools (Python, MIT) for patching the SecOC-protected steering rack of a 2022+ Toyota Tundra so it accepts openpilot steering; the author reports a first drive on 2026-12-19, lateral only. Toyota firmware and keys are not included, and the README warns that a mistake can leave the rack without power assist.
 - **[openpilot on the ARCFOX Kaola S (2024)](https://github.com/meichuanxiang/kaola-s-openpilot)** — Experimental CarrotPilot V9 port (MIT, docs in Chinese) that runs on a laptop with USB cameras and a CAN board: code, firmware patches, wiring, calibration and a step-by-step guide. Steers while the stock ACC keeps handling following; tested on one car, with no driver monitoring.
+- **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — Root-cause analysis and device-side patch (with Python scan scripts) that makes the steering-wheel follow-distance button select openpilot's longitudinal personality (relaxed / standard / aggressive) on a 2025 Toyota RAV4 (ICE) running sunnypilot, based on a scan of 658 rlog segments.
 
 ## CAN, DBC & data tools
 
@@ -189,6 +194,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[rlogscan](https://github.com/mlouielu/rlogscan)** — Command-line tool and Python library (BSD-3-Clause-Clear) that reads openpilot rlogs at scale: CAN decoded through the car's own DBC or bits you define, and any openpilot message by name, over your own routes or commaCarSegments.
 - **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — Read-only reverse engineering of the windscreen camera's CAN connection on a 2019 Peugeot 308 II (T9, manual gearbox), as groundwork for a future port: connector pinout, measurements and a KiCad schematic for a passive listen-only tap. Not a working port.
 - **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — Working notes, scan scripts (Python) and evidence from checking community ARS510 radar research against a 2025 Toyota RAV4 running sunnypilot, including a replay of the related opendbc pull request.
+- **[2018 Honda Odyssey CAN map](https://github.com/Swieter/honda-odyssey-2018-can)** — CAN map for the US 2018 Honda Odyssey (Python, MIT) as DBC, JSON and CSV with a definition, value list and status per signal, built from about 20 hours of comma four recordings: 78 powertrain-bus messages with 259 signals, plus the radar bus.
 
 ## Dashcam, UI & companions
 
@@ -230,6 +236,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[StarPilot for Home Assistant](https://github.com/natehuby76/starpilot-home-assistant)** — Home Assistant integration (MIT, HACS) for a comma running StarPilot with Galaxy: arrival automations for heat and lights, a garage prompt that only acts on a tap, parked location, drive summaries, device and battery alerts, and optional drive log copies.
 - **[C3 Mirror](https://github.com/yuzucheng/C3Mirror)** — Android and iOS apps plus a device-side service (MIT, docs in Chinese) that mirror the comma three's openpilot screen over the local network, with touch control on compatible forks. There is no pairing or password, so use it only on a network you control.
 - **[HUD Lab](https://github.com/greinermachine/hud-lab)** — Browser demo (JavaScript) that draws openpilot's predicted path as a windshield HUD in three styles (ribbon, time dots and a 3-second preview), using recorded drive data; it never accesses your camera.
+- **[openpilot in-car dashboard](https://github.com/Swieter/openpilot-in-car-dashboard)** — Local in-car dashboard (HTML, MIT) that runs on the comma device and shows live openpilot driving data on an iPad or iPhone over the comma's Wi-Fi, or replays recorded drives on a computer; no cloud or account. Built for a 2018 Honda Odyssey; the Honda-specific parts only fit that van and close relatives.
 
 ## Self-hosted backends & installers
 
@@ -243,6 +250,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[openpilot-nix (nixpilot)](https://github.com/Princemachiavelli/nixpilot)** — Nix flake that builds the openpilot stack from selectable forks and patchsets; current scope is opendbc tests, panda firmware and an installable openpilot branch per patchset, with a host build, AGNOS userspace and a Nix-based OS as next steps; no license file.
 - **[unchained](https://github.com/pfeiferj/unchained)** — One-way backup of comma device recordings to your own computer (Go, MIT): the same client runs on both ends and sends files directly over encrypted WebRTC, and deletions never propagate.
 - **[DP Installer](https://github.com/herizon1054/Dpinstaller)** — Android app (Kotlin, MIT) that installs openpilot or a fork on a comma 3, 3X or 4 from a phone over USB ADB, without a computer; it can flash the AGNOS version a branch needs after you confirm, and restore the previous install.
+- **[BogPilot self-hosted installer](https://github.com/BogPilot/self-hosted-installer)** — Builds and serves your own comma custom-software installer site (Python standard library, MIT) for any GitHub owner, repository name and branch, working around installer.comma.ai only cloning repositories named `openpilot`; from the BogPilot project.
 
 ## Models, training & research
 
@@ -280,6 +288,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[fs-openpilot](https://github.com/okaynils/fs-openpilot)** — Fine-tunes openpilot's end-to-end driving model for Formula Student Driverless (camera frames in, drivable path and cone detections out, without a map or SLAM), with simulation tooling.
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — Web page ranking openpilot / sunnypilot driving models from Ford owners' reviews in the BluePilot Discord (Nov 1 – Dec 22, 2026), weighted towards recent reviews and filterable by vehicle type and model size; no license file.
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — Shadow-mode vision pipeline (Python, MIT) that runs openpilot's `driving_supercombo.onnx` alongside YOLO26s object tracking on a PC GPU, fed by an Android phone camera or the MetaDrive simulator; advisory only, with no control of a real car.
+- **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — Runs openpilot's end-to-end driving model (Scarab or Springbok from openpilot 1.0) as a ROS 2 node on an Autoware vehicle: one front camera in, a planned trajectory out, no comma device needed (Python, Apache-2.0). Shadow mode only; not validated for vehicle control.
 
 ## Docs & learning
 
