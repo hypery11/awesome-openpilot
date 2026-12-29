@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-184-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--28-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-186-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -28,14 +28,14 @@
 
 ## 本週新增
 
-2026-12-22 至 2026-12-28 新增的條目（依 git 紀錄整理）。
+2026-12-23 至 2026-12-29 新增的條目（依 git 紀錄整理）。
 
-- **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — 衍生自 openpilot 的開源駕駛平台（MIT），整合功能安全、預期功能安全（SOTIF）、資安、AI 安全與持續更新的安全論證（living safety case），並保留廣泛車款相容性。 _(分支與發行版)_
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — 以 openpilot 0.11.2 為基礎的獨立分支（alpha 階段），支援舊款 Tesla Model S 與 Model X：Autopilot 1、Pre-Autopilot 的 Model S，以及 Autopilot 2／2.5（beta），可在 comma 3X 與 comma 4 上執行，並納入 FrogPilot、Tinkla、NotAutopilot 與 Jetlink 的部分功能。 _(分支與發行版)_
 - **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — 以 sunnypilot 為基礎的 openpilot 分支（Python，MIT），針對 Rivian R1T 與 R1S，提供角度轉向控制、Enhanced MADS 與速限跟隨；README 仍是 sunnypilot 原版，Rivian 相關內容請看儲存庫描述與提交紀錄。 _(分支與發行版)_
 - **[openpilot steering on the 2022+ Tundra (SecOC)](https://github.com/davispitts/openpilot-tundra-secoc)** — 修補 2022 年式起 Toyota Tundra 受 SecOC 保護的轉向機、使其接受 openpilot 轉向的紀錄與工具（Python，MIT）；作者表示 2026-12-19 完成首次上路，僅限橫向控制。不含 Toyota 韌體與金鑰，README 警告操作失誤可能讓轉向機失去動力輔助。 _(硬體與移植)_
 - **[openpilot on the ARCFOX Kaola S (2024)](https://github.com/meichuanxiang/kaola-s-openpilot)** — 在 2024 年式極狐考拉 S 上執行 CarrotPilot V9 的實驗性移植（MIT，簡體中文文件），使用筆電、USB 相機與 CAN 小板：包含程式碼、韌體修補、接線、標定與逐步教學。openpilot 負責轉向，跟車仍由原廠 ACC 處理；只在一輛車上測試過，且沒有駕駛監控。 _(硬體與移植)_
 - **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — 針對執行 sunnypilot 的 2025 年 Toyota RAV4（燃油版）所做的根因分析與裝置端修補（附 Python 掃描腳本），讓方向盤上的跟車距離按鈕可切換 openpilot 的縱向個性（relaxed / standard / aggressive）；分析基於 658 段 rlog 掃描。 _(硬體與移植)_
+- **[Ram 1500 longitudinal alpha](https://github.com/ramdt-openpilot/openpilot)** — 以 sunnypilot 為基礎、尚未經過測試的公開 alpha 分支（MIT），為 Ram 1500（DT，2019–24）加入 openpilot 油門與煞車（縱向）控制，並支援加裝 CAN 過濾器的 2018–20 Camry；安裝前請先閱讀其 ALPHA.md。 _(硬體與移植)_
 - **[rlogscan](https://github.com/mlouielu/rlogscan)** — 大量讀取 openpilot rlog 的命令列工具與 Python 函式庫（BSD-3-Clause-Clear）：可用車輛自己的 DBC 或自訂位元解碼 CAN，也能依名稱讀取任何 openpilot 訊息，資料來源可以是自己的路線或 commaCarSegments。 _(CAN、DBC 與資料工具)_
 - **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — 以唯讀方式逆向 2019 年 Peugeot 308 II（T9，手排）擋風玻璃攝影機的 CAN 連線，為日後移植打底：包含接頭腳位、量測數據，以及被動監聽分接器的 KiCad 電路圖。目前還不是可用的移植。 _(CAN、DBC 與資料工具)_
 - **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — 以一台執行 sunnypilot 的 2025 年 Toyota RAV4，比對社群 ARS510 雷達研究的工作筆記、掃描腳本（Python）與佐證資料，也包含相關 opendbc PR 的重播驗證。 _(CAN、DBC 與資料工具)_
@@ -52,10 +52,10 @@
 - **[unchained](https://github.com/pfeiferj/unchained)** — 把 comma 裝置的錄影單向備份到自己電腦的工具（Go，MIT）：兩端執行同一個用戶端，檔案透過加密的 WebRTC 直接傳輸，刪除動作不會同步。 _(自架後端與安裝工具)_
 - **[DP Installer](https://github.com/herizon1054/Dpinstaller)** — Android App（Kotlin，MIT），用手機透過 USB ADB 把 openpilot 或各家分支安裝到 comma 3、3X 或 4，不需要電腦；經你同意後可刷入分支所需的 AGNOS 版本，也能還原先前的安裝。 _(自架後端與安裝工具)_
 - **[BogPilot self-hosted installer](https://github.com/BogPilot/self-hosted-installer)** — 自行架設 comma 自訂軟體安裝器網站的工具（僅用 Python 標準函式庫，MIT），可指向任意 GitHub 擁有者、儲存庫名稱與分支，解決 installer.comma.ai 只能複製名為 `openpilot` 之儲存庫的限制；出自 BogPilot 專案。 _(自架後端與安裝工具)_
-- **[fs-openpilot](https://github.com/okaynils/fs-openpilot)** — 針對 Formula Student Driverless（方程式學生無人車）微調 openpilot 端對端駕駛模型：輸入相機畫面即輸出可行駛路徑與錐桶偵測，無需地圖或 SLAM，並附模擬工具。 _(模型、訓練與研究)_
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — 依 BluePilot Discord 上 Ford 車主評論（2026-11-01 至 12-22）為 openpilot／sunnypilot 駕駛模型排名的網頁，較新的評論權重較高，可依車型與模型大小篩選；未附授權檔。 _(模型、訓練與研究)_
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。 _(模型、訓練與研究)_
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — 將 openpilot 的端到端駕駛模型（openpilot 1.0 的 Scarab 或 Springbok）作為 ROS 2 節點在 Autoware 車輛上執行：輸入一支前鏡頭影像，輸出規劃軌跡，不需 comma 裝置（Python，Apache-2.0）。僅限影子模式，未經驗證可用於控制車輛。 _(模型、訓練與研究)_
+- **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Peugeot Expert K0 小改款（自排、原廠 ACC）openpilot 移植的轉向紀錄片段（CC-BY-4.0，已去除隱私資訊），涵蓋該移植的五個版本，可比較不同轉向限制的效果。 _(模型、訓練與研究)_
 
 </details>
 
@@ -168,6 +168,7 @@
 - **[openpilot steering on the 2022+ Tundra (SecOC)](https://github.com/davispitts/openpilot-tundra-secoc)** — 修補 2022 年式起 Toyota Tundra 受 SecOC 保護的轉向機、使其接受 openpilot 轉向的紀錄與工具（Python，MIT）；作者表示 2026-12-19 完成首次上路，僅限橫向控制。不含 Toyota 韌體與金鑰，README 警告操作失誤可能讓轉向機失去動力輔助。
 - **[openpilot on the ARCFOX Kaola S (2024)](https://github.com/meichuanxiang/kaola-s-openpilot)** — 在 2024 年式極狐考拉 S 上執行 CarrotPilot V9 的實驗性移植（MIT，簡體中文文件），使用筆電、USB 相機與 CAN 小板：包含程式碼、韌體修補、接線、標定與逐步教學。openpilot 負責轉向，跟車仍由原廠 ACC 處理；只在一輛車上測試過，且沒有駕駛監控。
 - **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — 針對執行 sunnypilot 的 2025 年 Toyota RAV4（燃油版）所做的根因分析與裝置端修補（附 Python 掃描腳本），讓方向盤上的跟車距離按鈕可切換 openpilot 的縱向個性（relaxed / standard / aggressive）；分析基於 658 段 rlog 掃描。
+- **[Ram 1500 longitudinal alpha](https://github.com/ramdt-openpilot/openpilot)** — 以 sunnypilot 為基礎、尚未經過測試的公開 alpha 分支（MIT），為 Ram 1500（DT，2019–24）加入 openpilot 油門與煞車（縱向）控制，並支援加裝 CAN 過濾器的 2018–20 Camry；安裝前請先閱讀其 ALPHA.md。
 
 ## CAN、DBC 與資料工具
 
@@ -289,6 +290,7 @@
 - **[Driving model scoreboard](https://github.com/M-Gilly/driving-model-scoreboard)** — 依 BluePilot Discord 上 Ford 車主評論（2026-11-01 至 12-22）為 openpilot／sunnypilot 駕駛模型排名的網頁，較新的評論權重較高，可依車型與模型大小篩選；未附授權檔。
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — 將 openpilot 的端到端駕駛模型（openpilot 1.0 的 Scarab 或 Springbok）作為 ROS 2 節點在 Autoware 車輛上執行：輸入一支前鏡頭影像，輸出規劃軌跡，不需 comma 裝置（Python，Apache-2.0）。僅限影子模式，未經驗證可用於控制車輛。
+- **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Peugeot Expert K0 小改款（自排、原廠 ACC）openpilot 移植的轉向紀錄片段（CC-BY-4.0，已去除隱私資訊），涵蓋該移植的五個版本，可比較不同轉向限制的效果。
 
 ## 文件與學習
 
