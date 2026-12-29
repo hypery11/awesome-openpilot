@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-186-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-187-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -11,6 +11,14 @@ English | [繁體中文](README.zh-TW.md)
 **Status:** Curated 2026-10. Contributions welcome.
 
 **Disclaimer:** openpilot and its forks are **driver assistance (Level 2)**, not self-driving. You must stay attentive with hands ready at all times. Installing or modifying it is your own responsibility; follow your local laws and regulations. Forks listed here are not endorsed by comma.ai or by this list.
+
+---
+
+## 📌 Pinned
+
+From the maintainer of this list.
+
+- **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — openpilot drives Grand Theft Auto VI from the video alone: a PS5 Remote Play stream on an Apple-silicon Mac is re-projected into a virtual windshield camera, and openpilot's steering and speed commands become controller input. No mods, no game files, no memory reading; story mode only (Python, AGPL-3.0). By the maintainer of this list.
 
 ---
 
@@ -291,6 +299,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — Shadow-mode vision pipeline (Python, MIT) that runs openpilot's `driving_supercombo.onnx` alongside YOLO26s object tracking on a PC GPU, fed by an Android phone camera or the MetaDrive simulator; advisory only, with no control of a real car.
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — Runs openpilot's end-to-end driving model (Scarab or Springbok from openpilot 1.0) as a ROS 2 node on an Autoware vehicle: one front camera in, a planned trajectory out, no comma device needed (Python, Apache-2.0). Shadow mode only; not validated for vehicle control.
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Privacy-cleaned steering log fragments (CC-BY-4.0) from an openpilot port for the Peugeot Expert K0 facelift (automatic, factory ACC), across five versions of the port so the effect of its steering limits can be compared.
+- **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — openpilot drives Grand Theft Auto VI from the video alone: a PS5 Remote Play stream on an Apple-silicon Mac is re-projected into a virtual windshield camera, and openpilot's steering and speed commands become controller input. No mods, no game files, no memory reading; story mode only (Python, AGPL-3.0). By the maintainer of this list.
 
 ## Docs & learning
 

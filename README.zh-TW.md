@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-186-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-187-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--29-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -11,6 +11,14 @@
 **狀態：** 2026-10 整理，歡迎貢獻。
 
 **免責聲明：** openpilot 及其分支是**駕駛輔助（L2）**，不是自動駕駛，必須全程專注、隨時接手。安裝或修改風險自負，請遵守當地法規。本清單不代表 comma.ai 或本清單背書。
+
+---
+
+## 📌 置頂
+
+本清單維護者的專案。
+
+- **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — 讓 openpilot 只靠畫面開《GTA VI》：在 Apple silicon Mac 上接收 PS5 Remote Play 串流，重新投影成虛擬擋風玻璃鏡頭，再把 openpilot 的轉向與速度指令轉成手把輸入。不改遊戲、不讀遊戲檔或記憶體，僅限劇情模式（Python，AGPL-3.0）。本清單維護者的專案。
 
 ---
 
@@ -291,6 +299,7 @@
 - **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — 將 openpilot 的端到端駕駛模型（openpilot 1.0 的 Scarab 或 Springbok）作為 ROS 2 節點在 Autoware 車輛上執行：輸入一支前鏡頭影像，輸出規劃軌跡，不需 comma 裝置（Python，Apache-2.0）。僅限影子模式，未經驗證可用於控制車輛。
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Peugeot Expert K0 小改款（自排、原廠 ACC）openpilot 移植的轉向紀錄片段（CC-BY-4.0，已去除隱私資訊），涵蓋該移植的五個版本，可比較不同轉向限制的效果。
+- **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — 讓 openpilot 只靠畫面開《GTA VI》：在 Apple silicon Mac 上接收 PS5 Remote Play 串流，重新投影成虛擬擋風玻璃鏡頭，再把 openpilot 的轉向與速度指令轉成手把輸入。不改遊戲、不讀遊戲檔或記憶體，僅限劇情模式（Python，AGPL-3.0）。本清單維護者的專案。
 
 ## 文件與學習
 
