@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-190-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--31-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-192-blue)](#目錄) [![Last updated](https://img.shields.io/badge/last_updated-2027--01--01-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 [English](README.md) | 繁體中文
 
@@ -36,28 +36,25 @@
 
 ## 本週新增
 
-2026-12-25 至 2026-12-31 新增的條目（依 git 紀錄整理）。
+2026-12-26 至 2027-01-01 新增的條目（依 git 紀錄整理）。
 
-- **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — 以 sunnypilot 為基礎的 openpilot 分支（Python，MIT），針對 Rivian R1T 與 R1S，提供角度轉向控制、Enhanced MADS 與速限跟隨；README 仍是 sunnypilot 原版，Rivian 相關內容請看儲存庫描述與提交紀錄。 _(分支與發行版)_
+- **[openpilot-optimized](https://github.com/joongyu01/openpilot-optimized)** — CarrotPilot 的工作分支（MIT），在裝於 Hyundai Ioniq 5 PE 的 comma four 上最佳化 CarrotPilot 的 Rust 執行環境，附同一台裝置約 34.5 小時紀錄的實測，比較 Python、初版 Rust 與最佳化 Rust 版本的 8 核心 CPU 使用率，另有韓文、英文、簡體中文的最佳化案例說明；README 為韓文。 _(分支與發行版)_
 - **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — 針對執行 sunnypilot 的 2025 年 Toyota RAV4（燃油版）所做的根因分析與裝置端修補（附 Python 掃描腳本），讓方向盤上的跟車距離按鈕可切換 openpilot 的縱向個性（relaxed / standard / aggressive）；分析基於 658 段 rlog 掃描。 _(硬體與移植)_
 - **[Ram 1500 longitudinal alpha](https://github.com/ramdt-openpilot/openpilot)** — 以 sunnypilot 為基礎、尚未經過測試的公開 alpha 分支（MIT），為 Ram 1500（DT，2019–24）加入 openpilot 油門與煞車（縱向）控制，並支援加裝 CAN 過濾器的 2018–20 Camry；安裝前請先閱讀其 ALPHA.md。 _(硬體與移植)_
-- **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — 以唯讀方式逆向 2019 年 Peugeot 308 II（T9，手排）擋風玻璃攝影機的 CAN 連線，為日後移植打底：包含接頭腳位、量測數據，以及被動監聽分接器的 KiCad 電路圖。目前還不是可用的移植。 _(CAN、DBC 與資料工具)_
-- **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — 以一台執行 sunnypilot 的 2025 年 Toyota RAV4，比對社群 ARS510 雷達研究的工作筆記、掃描腳本（Python）與佐證資料，也包含相關 opendbc PR 的重播驗證。 _(CAN、DBC 與資料工具)_
 - **[2018 Honda Odyssey CAN map](https://github.com/Swieter/honda-odyssey-2018-can)** — 美規 2018 年 Honda Odyssey 的 CAN 對照表（Python，MIT），提供 DBC、JSON 與 CSV，每個訊號附定義、值列表與狀態；以 comma four 約 20 小時的錄製資料整理：動力系統匯流排 78 則訊息、259 個訊號，另含雷達匯流排。 _(CAN、DBC 與資料工具)_
 - **[OpenBYDBC](https://github.com/yanwuu/OpenBYDBC)** — 實驗性的 BYD 車輛移植、DBC 函式庫、Panda 安全層與非破壞式 Black Panda 線束文件（MIT），適用於 openpilot／sunnypilot；作者提醒僅供學習與研究，大量內容由 AI 輔助且未經完整道路驗證。 _(CAN、DBC 與資料工具)_
-- **[HUD Lab](https://github.com/greinermachine/hud-lab)** — 瀏覽器示範（JavaScript），用錄製的行車資料把 openpilot 的預測路徑畫成擋風玻璃 HUD，有路徑帶、時間點與 3 秒預覽三種樣式；不會存取你的攝影機。 _(行車紀錄、UI 與周邊)_
 - **[openpilot in-car dashboard](https://github.com/Swieter/openpilot-in-car-dashboard)** — 在車內本機運作的儀表板（HTML，MIT）：在 comma 裝置上執行，透過 comma 自身的 Wi-Fi 在 iPad 或 iPhone 上顯示即時 openpilot 行車資料，也能在電腦上重播已錄製的行程；不需雲端或帳號。為 2018 年 Honda Odyssey 打造，Honda 專屬部分僅適用該車及相近車型。 _(行車紀錄、UI 與周邊)_
-
-<details>
-<summary>本週另外新增 7 條</summary>
-
 - **[StarPilot for Home Assistant (rapmarz16)](https://github.com/rapmarz16/starpilot-homeassistant)** — 非官方 Home Assistant 自訂整合（MIT，HACS；公開測試版），適用於 comma 3、3X 與 comma four 上的 StarPilot，直接連到 StarPilot 內建的 Galaxy 伺服器（Firestar Link、區網或 Tailscale），裝置上不需額外軟體，也不依賴 comma.ai 雲端。 _(行車紀錄、UI 與周邊)_
 - **[BogPilot self-hosted installer](https://github.com/BogPilot/self-hosted-installer)** — 自行架設 comma 自訂軟體安裝器網站的工具（僅用 Python 標準函式庫，MIT），可指向任意 GitHub 擁有者、儲存庫名稱與分支，解決 installer.comma.ai 只能複製名為 `openpilot` 之儲存庫的限制；出自 BogPilot 專案。 _(自架後端與安裝工具)_
-- **[AutoVision](https://github.com/mehdiacho/AutoVision)** — 影子模式視覺管線（Python，MIT），在電腦 GPU 上同時執行 openpilot 的 `driving_supercombo.onnx` 與 YOLO26s 物件追蹤，影像來自 Android 手機鏡頭或 MetaDrive 模擬器；僅供提示，不會控制實車。 _(模型、訓練與研究)_
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — 將 openpilot 的端到端駕駛模型（openpilot 1.0 的 Scarab 或 Springbok）作為 ROS 2 節點在 Autoware 車輛上執行：輸入一支前鏡頭影像，輸出規劃軌跡，不需 comma 裝置（Python，Apache-2.0）。僅限影子模式，未經驗證可用於控制車輛。 _(模型、訓練與研究)_
+
+<details>
+<summary>本週另外新增 4 條</summary>
+
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Peugeot Expert K0 小改款（自排、原廠 ACC）openpilot 移植的轉向紀錄片段（CC-BY-4.0，已去除隱私資訊），涵蓋該移植的五個版本，可比較不同轉向限制的效果。 _(模型、訓練與研究)_
 - **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — 讓 openpilot 只靠畫面開《GTA VI》：在 Apple silicon Mac 上接收 PS5 Remote Play 串流，重新投影成虛擬擋風玻璃鏡頭，再把 openpilot 的轉向與速度指令轉成手把輸入。不改遊戲、不讀遊戲檔或記憶體，僅限劇情模式（Python，AGPL-3.0）。本清單維護者的專案。 _(模型、訓練與研究)_
 - **[Apex](https://github.com/Showdown76py/Apex)** — 僅供模擬的專案（MIT），讓 openpilot 1.0 的 Springbok 駕駛模型依鏡頭影像與規劃路線在 BeamNG.tech 中駕駛，並提供瀏覽器駕駛艙，可選目的地、重播轉彎以比較模型預測與實際行駛路徑。 _(模型、訓練與研究)_
+- **[driver-blind-spot-finder](https://github.com/Skumm00/driver-blind-spot-finder)** — Claude Code 技能，用來找出 openpilot 駕駛監控模型的盲點：構想可能讓睡著的駕駛不被偵測的情境，用 Magic Hour 生成 AI 車內影片（需要 Magic Hour API 金鑰），再在筆電上以真正的 openpilot 模型逐格評分，最後輸出即時顯示分數的影片。未附授權檔。 _(模型、訓練與研究)_
 
 </details>
 
@@ -140,6 +137,7 @@
 - **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — 衍生自 openpilot 的開源駕駛平台（MIT），整合功能安全、預期功能安全（SOTIF）、資安、AI 安全與持續更新的安全論證（living safety case），並保留廣泛車款相容性。
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — 以 openpilot 0.11.2 為基礎的獨立分支（alpha 階段），支援舊款 Tesla Model S 與 Model X：Autopilot 1、Pre-Autopilot 的 Model S，以及 Autopilot 2／2.5（beta），可在 comma 3X 與 comma 4 上執行，並納入 FrogPilot、Tinkla、NotAutopilot 與 Jetlink 的部分功能。
 - **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — 以 sunnypilot 為基礎的 openpilot 分支（Python，MIT），針對 Rivian R1T 與 R1S，提供角度轉向控制、Enhanced MADS 與速限跟隨；README 仍是 sunnypilot 原版，Rivian 相關內容請看儲存庫描述與提交紀錄。
+- **[openpilot-optimized](https://github.com/joongyu01/openpilot-optimized)** — CarrotPilot 的工作分支（MIT），在裝於 Hyundai Ioniq 5 PE 的 comma four 上最佳化 CarrotPilot 的 Rust 執行環境，附同一台裝置約 34.5 小時紀錄的實測，比較 Python、初版 Rust 與最佳化 Rust 版本的 8 核心 CPU 使用率，另有韓文、英文、簡體中文的最佳化案例說明；README 為韓文。
 
 ## 硬體與移植
 
@@ -297,6 +295,7 @@
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Peugeot Expert K0 小改款（自排、原廠 ACC）openpilot 移植的轉向紀錄片段（CC-BY-4.0，已去除隱私資訊），涵蓋該移植的五個版本，可比較不同轉向限制的效果。
 - **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — 讓 openpilot 只靠畫面開《GTA VI》：在 Apple silicon Mac 上接收 PS5 Remote Play 串流，重新投影成虛擬擋風玻璃鏡頭，再把 openpilot 的轉向與速度指令轉成手把輸入。不改遊戲、不讀遊戲檔或記憶體，僅限劇情模式（Python，AGPL-3.0）。本清單維護者的專案。
 - **[Apex](https://github.com/Showdown76py/Apex)** — 僅供模擬的專案（MIT），讓 openpilot 1.0 的 Springbok 駕駛模型依鏡頭影像與規劃路線在 BeamNG.tech 中駕駛，並提供瀏覽器駕駛艙，可選目的地、重播轉彎以比較模型預測與實際行駛路徑。
+- **[driver-blind-spot-finder](https://github.com/Skumm00/driver-blind-spot-finder)** — Claude Code 技能，用來找出 openpilot 駕駛監控模型的盲點：構想可能讓睡著的駕駛不被偵測的情境，用 Magic Hour 生成 AI 車內影片（需要 Magic Hour API 金鑰），再在筆電上以真正的 openpilot 模型逐格評分，最後輸出即時顯示分數的影片。未附授權檔。
 
 ## 文件與學習
 

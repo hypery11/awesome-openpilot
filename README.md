@@ -2,7 +2,7 @@
 
 ![Awesome openpilot](assets/banner.png)
 
-[![Entries](https://img.shields.io/badge/entries-190-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2026--12--31-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
+[![Entries](https://img.shields.io/badge/entries-192-blue)](#contents) [![Last updated](https://img.shields.io/badge/last_updated-2027--01--01-brightgreen)](https://github.com/hypery11/awesome-openpilot/commits/main/) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE) [![Link check](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml/badge.svg)](https://github.com/hypery11/awesome-openpilot/actions/workflows/links.yml)
 
 English | [繁體中文](README.zh-TW.md)
 
@@ -36,28 +36,25 @@ The projects people actually share. Everything below is the map around them, not
 
 ## New this week
 
-Added between 2026-12-25 and 2026-12-31 (derived from git history).
+Added between 2026-12-26 and 2027-01-01 (derived from git history).
 
-- **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — sunnypilot-based openpilot fork (Python, MIT) for the Rivian R1T and R1S, with angle steering, Enhanced MADS and speed limit following; the README is still the stock sunnypilot one, so check the repo description and commits for the Rivian work. _(Forks & distributions)_
+- **[openpilot-optimized](https://github.com/joongyu01/openpilot-optimized)** — CarrotPilot work branch (MIT) that optimizes CarrotPilot's Rust runtime on a comma four in a Hyundai Ioniq 5 PE, with measurements from about 34.5 hours of the same device's logs comparing 8-core CPU use across Python, early Rust and optimized Rust builds, plus optimization case write-ups in Korean, English and Simplified Chinese; README in Korean. _(Forks & distributions)_
 - **[RAV4 follow-distance button fix](https://github.com/S3hlat/Rav4-ICE-2025-follow-distance-button)** — Root-cause analysis and device-side patch (with Python scan scripts) that makes the steering-wheel follow-distance button select openpilot's longitudinal personality (relaxed / standard / aggressive) on a 2025 Toyota RAV4 (ICE) running sunnypilot, based on a scan of 658 rlog segments. _(Hardware & ports)_
 - **[Ram 1500 longitudinal alpha](https://github.com/ramdt-openpilot/openpilot)** — Untested public alpha branch based on sunnypilot (MIT) adding openpilot gas and brake (longitudinal) control for the Ram 1500 (DT, 2019-24), plus the 2018-20 Camry with a CAN filter; read its ALPHA.md before installing. _(Hardware & ports)_
-- **[openpilot-308-peugeot](https://github.com/pickle-dev-fr/openpilot-308-peugeot)** — Read-only reverse engineering of the windscreen camera's CAN connection on a 2019 Peugeot 308 II (T9, manual gearbox), as groundwork for a future port: connector pinout, measurements and a KiCad schematic for a passive listen-only tap. Not a working port. _(CAN, DBC & data tools)_
-- **[RAV4 ARS510 radar findings](https://github.com/S3hlat/rav4-ars510-radar-findings)** — Working notes, scan scripts (Python) and evidence from checking community ARS510 radar research against a 2025 Toyota RAV4 running sunnypilot, including a replay of the related opendbc pull request. _(CAN, DBC & data tools)_
 - **[2018 Honda Odyssey CAN map](https://github.com/Swieter/honda-odyssey-2018-can)** — CAN map for the US 2018 Honda Odyssey (Python, MIT) as DBC, JSON and CSV with a definition, value list and status per signal, built from about 20 hours of comma four recordings: 78 powertrain-bus messages with 259 signals, plus the radar bus. _(CAN, DBC & data tools)_
 - **[OpenBYDBC](https://github.com/yanwuu/OpenBYDBC)** — Experimental BYD vehicle port, DBC library, Panda safety layer and non-destructive Black Panda harness documentation (MIT) for openpilot / sunnypilot; the author warns it is for learning and research, largely AI-assisted and not fully road-verified. _(CAN, DBC & data tools)_
-- **[HUD Lab](https://github.com/greinermachine/hud-lab)** — Browser demo (JavaScript) that draws openpilot's predicted path as a windshield HUD in three styles (ribbon, time dots and a 3-second preview), using recorded drive data; it never accesses your camera. _(Dashcam, UI & companions)_
 - **[openpilot in-car dashboard](https://github.com/Swieter/openpilot-in-car-dashboard)** — Local in-car dashboard (HTML, MIT) that runs on the comma device and shows live openpilot driving data on an iPad or iPhone over the comma's Wi-Fi, or replays recorded drives on a computer; no cloud or account. Built for a 2018 Honda Odyssey; the Honda-specific parts only fit that van and close relatives. _(Dashcam, UI & companions)_
-
-<details>
-<summary>7 more added this week</summary>
-
 - **[StarPilot for Home Assistant (rapmarz16)](https://github.com/rapmarz16/starpilot-homeassistant)** — Unofficial Home Assistant custom integration (MIT, HACS; public beta) for StarPilot on comma 3, 3X and comma four, talking directly to StarPilot's built-in Galaxy server (Firestar Link, local LAN or Tailscale) with no extra software on the device and no comma.ai cloud dependency. _(Dashcam, UI & companions)_
 - **[BogPilot self-hosted installer](https://github.com/BogPilot/self-hosted-installer)** — Builds and serves your own comma custom-software installer site (Python standard library, MIT) for any GitHub owner, repository name and branch, working around installer.comma.ai only cloning repositories named `openpilot`; from the BogPilot project. _(Self-hosted backends & installers)_
-- **[AutoVision](https://github.com/mehdiacho/AutoVision)** — Shadow-mode vision pipeline (Python, MIT) that runs openpilot's `driving_supercombo.onnx` alongside YOLO26s object tracking on a PC GPU, fed by an Android phone camera or the MetaDrive simulator; advisory only, with no control of a real car. _(Models, training & research)_
 - **[openpilot_autoware](https://github.com/Max-Bin/openpilot_autoware)** — Runs openpilot's end-to-end driving model (Scarab or Springbok from openpilot 1.0) as a ROS 2 node on an Autoware vehicle: one front camera in, a planned trajectory out, no comma device needed (Python, Apache-2.0). Shadow mode only; not validated for vehicle control. _(Models, training & research)_
+
+<details>
+<summary>4 more added this week</summary>
+
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Privacy-cleaned steering log fragments (CC-BY-4.0) from an openpilot port for the Peugeot Expert K0 facelift (automatic, factory ACC), across five versions of the port so the effect of its steering limits can be compared. _(Models, training & research)_
 - **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — openpilot drives Grand Theft Auto VI from the video alone: a PS5 Remote Play stream on an Apple-silicon Mac is re-projected into a virtual windshield camera, and openpilot's steering and speed commands become controller input. No mods, no game files, no memory reading; story mode only (Python, AGPL-3.0). By the maintainer of this list. _(Models, training & research)_
 - **[Apex](https://github.com/Showdown76py/Apex)** — Simulation-only project (MIT) that lets the Springbok driving model from openpilot 1.0 drive in BeamNG.tech from camera images and a planned route, with a browser cockpit for picking a destination and replaying turns to compare the prediction with the path taken. _(Models, training & research)_
+- **[driver-blind-spot-finder](https://github.com/Skumm00/driver-blind-spot-finder)** — Claude Code skill that looks for blind spots in openpilot's driver monitoring model: it works out scenarios that might hide a sleeping driver, generates AI cabin videos with Magic Hour (needs a Magic Hour API key), and scores every frame with the real openpilot model on your laptop, ending with videos that show the scores live. No license file. _(Models, training & research)_
 
 </details>
 
@@ -140,6 +137,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[LionDriver](https://github.com/jherrodthomas/LionDriver)** — Open-source driving platform (MIT) derived from openpilot that integrates functional safety, SOTIF, cybersecurity, AI safety and a living safety case with transparent engineering assurance while preserving broad vehicle compatibility.
 - **[BogPilot](https://github.com/BogPilot/openpilot)** — Independent openpilot 0.11.2 fork (alpha) for legacy Tesla Model S and Model X: Autopilot 1, Pre-Autopilot Model S and Autopilot 2 / 2.5 (beta) on the comma 3X and comma 4, with elements from FrogPilot, Tinkla, NotAutopilot and Jetlink.
 - **[openpilot for Rivian (evpilotgo)](https://github.com/evpilotgo/openpilot)** — sunnypilot-based openpilot fork (Python, MIT) for the Rivian R1T and R1S, with angle steering, Enhanced MADS and speed limit following; the README is still the stock sunnypilot one, so check the repo description and commits for the Rivian work.
+- **[openpilot-optimized](https://github.com/joongyu01/openpilot-optimized)** — CarrotPilot work branch (MIT) that optimizes CarrotPilot's Rust runtime on a comma four in a Hyundai Ioniq 5 PE, with measurements from about 34.5 hours of the same device's logs comparing 8-core CPU use across Python, early Rust and optimized Rust builds, plus optimization case write-ups in Korean, English and Simplified Chinese; README in Korean.
 
 ## Hardware & ports
 
@@ -297,6 +295,7 @@ Taken from each project's README and GitHub on 2026-10-21. Forks change fast, so
 - **[Peugeot Expert K0 steering logs](https://github.com/48mc2npv9m-dot/expert-k0-logs)** — Privacy-cleaned steering log fragments (CC-BY-4.0) from an openpilot port for the Peugeot Expert K0 facelift (automatic, factory ACC), across five versions of the port so the effect of its steering limits can be compared.
 - **[openpilot-gta6](https://github.com/hypery11/openpilot-gta6)** — openpilot drives Grand Theft Auto VI from the video alone: a PS5 Remote Play stream on an Apple-silicon Mac is re-projected into a virtual windshield camera, and openpilot's steering and speed commands become controller input. No mods, no game files, no memory reading; story mode only (Python, AGPL-3.0). By the maintainer of this list.
 - **[Apex](https://github.com/Showdown76py/Apex)** — Simulation-only project (MIT) that lets the Springbok driving model from openpilot 1.0 drive in BeamNG.tech from camera images and a planned route, with a browser cockpit for picking a destination and replaying turns to compare the prediction with the path taken.
+- **[driver-blind-spot-finder](https://github.com/Skumm00/driver-blind-spot-finder)** — Claude Code skill that looks for blind spots in openpilot's driver monitoring model: it works out scenarios that might hide a sleeping driver, generates AI cabin videos with Magic Hour (needs a Magic Hour API key), and scores every frame with the real openpilot model on your laptop, ending with videos that show the scores live. No license file.
 
 ## Docs & learning
 
